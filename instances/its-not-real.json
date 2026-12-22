@@ -1,0 +1,380 @@
+[
+    {
+        "path":  "mods/fancymenu_neoforge_3.11.1_MC_1.21.1.jar",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/its-not-real-v1/bc9936a63332b56ee35917559eb32568a3097ce0.jar",
+        "size":  37826919,
+        "hash":  "bc9936a63332b56ee35917559eb32568a3097ce0"
+    },
+    {
+        "path":  "mods/geckolib-neoforge-1.21.1-4.9.6.jar",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/its-not-real-v1/56a92ca535021e7ebcc55c51617500d708416ca0.jar",
+        "size":  639024,
+        "hash":  "56a92ca535021e7ebcc55c51617500d708416ca0"
+    },
+    {
+        "path":  "mods/its_not_real-2.0.1-neoforge-1.21.1.jar",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/its-not-real-v1/cd397cbaa4327c2999a708ea84ea6b3b711e825c.jar",
+        "size":  105734089,
+        "hash":  "cd397cbaa4327c2999a708ea84ea6b3b711e825c"
+    },
+    {
+        "path":  "mods/jei-1.21.1-neoforge-19.76.1.484.jar",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/its-not-real-v1/fddcd847175d82282d6f406c9efa3ff1a95b71de.jar",
+        "size":  7104181,
+        "hash":  "fddcd847175d82282d6f406c9efa3ff1a95b71de"
+    },
+    {
+        "path":  "mods/kleiders_custom_renderer-7.2.1-neoforge-1.21.1.jar",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/its-not-real-v1/4b7358a4f295239f6f7502407b9c2c480f1196fa.jar",
+        "size":  58963,
+        "hash":  "4b7358a4f295239f6f7502407b9c2c480f1196fa"
+    },
+    {
+        "path":  "mods/konkrete_neoforge_1.9.9_MC_1.21.jar",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/its-not-real-v1/97771eb287d5ac7fe667d1df9493d5e54c8ca1fa.jar",
+        "size":  618842,
+        "hash":  "97771eb287d5ac7fe667d1df9493d5e54c8ca1fa"
+    },
+    {
+        "path":  "mods/melody_neoforge_1.0.10_MC_1.21.jar",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/its-not-real-v1/e83052a92c4ca0016bcfe7f0207273983dc84698.jar",
+        "size":  36096,
+        "hash":  "e83052a92c4ca0016bcfe7f0207273983dc84698"
+    },
+    {
+        "path":  "mods/mezz_config-1.21.1-neoforge-0.7.4-standalone.jar",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/its-not-real-v1/9ccf250d2fa167a4b12634a0b273510b26e4f2de.jar",
+        "size":  347845,
+        "hash":  "9ccf250d2fa167a4b12634a0b273510b26e4f2de"
+    },
+    {
+        "path":  "mods/Pehkui-3.8.3+1.21-neoforge.jar",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/its-not-real-v1/4ae35b04b0fca7b170417a12d6da6a693281574b.jar",
+        "size":  507568,
+        "hash":  "4ae35b04b0fca7b170417a12d6da6a693281574b"
+    },
+    {
+        "path":  "mods/sodium-neoforge-0.8.15-mc1.21.1.jar",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/its-not-real-v1/68c5a80d9b4d9a11ff585862cc2ad4b5d44f1d2e.jar",
+        "size":  1298426,
+        "hash":  "68c5a80d9b4d9a11ff585862cc2ad4b5d44f1d2e"
+    },
+    {
+        "path":  "mods/voicechat-neoforge-1.21.1-2.6.28.jar",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/its-not-real-v1/b2c7af178ff79546e4f4eb6aab2883189c4c99be.jar",
+        "size":  4936883,
+        "hash":  "b2c7af178ff79546e4f4eb6aab2883189c4c99be"
+    },
+    {
+        "path":  "mods/xaerominimap-neoforge-1.21.1-26.6.0.jar",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/its-not-real-v1/551e8e2aa3498b506cc949a74606cdc0380e5e00.jar",
+        "size":  2186351,
+        "hash":  "551e8e2aa3498b506cc949a74606cdc0380e5e00"
+    },
+    {
+        "path":  "config/fml.toml",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/its-not-real-v1/65d48e5dee041247b47d639c5ca7299e9dbbeb96.toml",
+        "size":  1550,
+        "hash":  "65d48e5dee041247b47d639c5ca7299e9dbbeb96"
+    },
+    {
+        "path":  "config/ITS_NOT_REAL.toml",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/its-not-real-v1/058088bf01747573a19fa3e03c0b2388bc2b02ed.toml",
+        "size":  4463,
+        "hash":  "058088bf01747573a19fa3e03c0b2388bc2b02ed"
+    },
+    {
+        "path":  "config/neoforge-client.toml",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/its-not-real-v1/b51515abb0c65a891514baffb4c78d2357ecd1ed.toml",
+        "size":  578,
+        "hash":  "b51515abb0c65a891514baffb4c78d2357ecd1ed"
+    },
+    {
+        "path":  "config/neoforge-common.toml",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/its-not-real-v1/2e904b9a9bf2c03e8dfe4d0b3b43dee9965c062b.toml",
+        "size":  1050,
+        "hash":  "2e904b9a9bf2c03e8dfe4d0b3b43dee9965c062b"
+    },
+    {
+        "path":  "config/pehkui-client.toml",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/its-not-real-v1/f84c35cc9fa9367574eae41f658d67ec74fbcc81.toml",
+        "size":  169,
+        "hash":  "f84c35cc9fa9367574eae41f658d67ec74fbcc81"
+    },
+    {
+        "path":  "config/pehkui-common.toml",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/its-not-real-v1/10b8cbd627d7a9df1886b7746b8daa28909f2a09.toml",
+        "size":  403,
+        "hash":  "10b8cbd627d7a9df1886b7746b8daa28909f2a09"
+    },
+    {
+        "path":  "config/sodium-fingerprint.json",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/its-not-real-v1/fdc6d9e5767654e01a2e90aea619c887c452acc3.json",
+        "size":  427,
+        "hash":  "fdc6d9e5767654e01a2e90aea619c887c452acc3"
+    },
+    {
+        "path":  "config/sodium-mixins.properties",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/its-not-real-v1/5455463ee999b945c1cff8ae90f2b705e19fb86c.properties",
+        "size":  258,
+        "hash":  "5455463ee999b945c1cff8ae90f2b705e19fb86c"
+    },
+    {
+        "path":  "config/sodium-options.json",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/its-not-real-v1/f94c57d0a992e4201e71401c82e2de166bb9bd48.json",
+        "size":  762,
+        "hash":  "f94c57d0a992e4201e71401c82e2de166bb9bd48"
+    },
+    {
+        "path":  "config/xaerohud.txt",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/its-not-real-v1/9b2b47ea69e26908152d7ed1c6f90222745dced0.txt",
+        "size":  123,
+        "hash":  "9b2b47ea69e26908152d7ed1c6f90222745dced0"
+    },
+    {
+        "path":  "config/fancymenu/customizablemenus.txt",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/its-not-real-v1/e6ffb2badf3910d3152b706e0e369cc6f3a84c42.txt",
+        "size":  76,
+        "hash":  "e6ffb2badf3910d3152b706e0e369cc6f3a84c42"
+    },
+    {
+        "path":  "config/fancymenu/custom_gui_screens.txt",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/its-not-real-v1/50b4602527a4e3cfea6016ec001f3b68ace1d65c.txt",
+        "size":  51,
+        "hash":  "50b4602527a4e3cfea6016ec001f3b68ace1d65c"
+    },
+    {
+        "path":  "config/fancymenu/legacy_checklist.txt",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/its-not-real-v1/f1569161a6ad24cc61b02dece317ea16e351ff1e.txt",
+        "size":  42,
+        "hash":  "f1569161a6ad24cc61b02dece317ea16e351ff1e"
+    },
+    {
+        "path":  "config/fancymenu/options.txt",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/its-not-real-v1/b4d2f796a8ac61d08fe96781f5543af09326e913.txt",
+        "size":  4722,
+        "hash":  "b4d2f796a8ac61d08fe96781f5543af09326e913"
+    },
+    {
+        "path":  "config/fancymenu/user_variables.db",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/its-not-real-v1/b41f9d7688944b0d96eaa089a5a5bb74af28d258.db",
+        "size":  23,
+        "hash":  "b41f9d7688944b0d96eaa089a5a5bb74af28d258"
+    },
+    {
+        "path":  "config/fancymenu/customization/menudeltita.txt",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/its-not-real-v1/29b46c7f0b4c97a3e45d8c9eb63c01726a24997d.txt",
+        "size":  61417,
+        "hash":  "29b46c7f0b4c97a3e45d8c9eb63c01726a24997d"
+    },
+    {
+        "path":  "config/fancymenu/layout_editor/widgets/element_layer_control.lewidget",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/its-not-real-v1/adc605cf794120522f34a402a4301baf4e59350d.lewidget",
+        "size":  197,
+        "hash":  "adc605cf794120522f34a402a4301baf4e59350d"
+    },
+    {
+        "path":  "config/fancymenu/ui_themes/cherry_blossom.json",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/its-not-real-v1/9a453a566f041ddbc39e17918acdac90f6eaed38.json",
+        "size":  9349,
+        "hash":  "9a453a566f041ddbc39e17918acdac90f6eaed38"
+    },
+    {
+        "path":  "config/fancymenu/ui_themes/cozy_campfire.json",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/its-not-real-v1/e7fbd4e11f3e969d20d7c713e61fa6d6cedd077e.json",
+        "size":  9347,
+        "hash":  "e7fbd4e11f3e969d20d7c713e61fa6d6cedd077e"
+    },
+    {
+        "path":  "config/fancymenu/ui_themes/dark.json",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/its-not-real-v1/50cf262abee1419409064d3f3cb08771eff71318.json",
+        "size":  9329,
+        "hash":  "50cf262abee1419409064d3f3cb08771eff71318"
+    },
+    {
+        "path":  "config/fancymenu/ui_themes/dark_high_contrast.json",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/its-not-real-v1/9583fa877b286337557aae3429f91d66682091b7.json",
+        "size":  9359,
+        "hash":  "9583fa877b286337557aae3429f91d66682091b7"
+    },
+    {
+        "path":  "config/fancymenu/ui_themes/light.json",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/its-not-real-v1/5b9e9bc9d4d683584c919bcdae3b75581ae42f60.json",
+        "size":  9331,
+        "hash":  "5b9e9bc9d4d683584c919bcdae3b75581ae42f60"
+    },
+    {
+        "path":  "config/fancymenu/ui_themes/light_high_contrast.json",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/its-not-real-v1/8a290f6e1a0bdf2be972878e1c134a0c31f4a069.json",
+        "size":  9361,
+        "hash":  "8a290f6e1a0bdf2be972878e1c134a0c31f4a069"
+    },
+    {
+        "path":  "config/fancymenu/ui_themes/pumpkin_soup.json",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/its-not-real-v1/39c96a61bdeb936b151e38d0050b70abb78e3620.json",
+        "size":  9345,
+        "hash":  "39c96a61bdeb936b151e38d0050b70abb78e3620"
+    },
+    {
+        "path":  "config/fancymenu/ui_themes/purple_void.json",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/its-not-real-v1/9e38ca299adfe6ab2ad331c6adb80e26ff823da8.json",
+        "size":  9343,
+        "hash":  "9e38ca299adfe6ab2ad331c6adb80e26ff823da8"
+    },
+    {
+        "path":  "config/fancymenu/ui_themes/spooky_season.json",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/its-not-real-v1/9fa05d2794bdec26dee5224075c98bd7da9c1a0d.json",
+        "size":  9347,
+        "hash":  "9fa05d2794bdec26dee5224075c98bd7da9c1a0d"
+    },
+    {
+        "path":  "config/jei/client/default/jei-client.ini",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/its-not-real-v1/4920613ec2328b4b11b2fc10427c6ad4ae302d17.ini",
+        "size":  16999,
+        "hash":  "4920613ec2328b4b11b2fc10427c6ad4ae302d17"
+    },
+    {
+        "path":  "config/jei/client/default/jei-colors.ini",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/its-not-real-v1/1044f6310eb4e62253c9d9e1ba3a9313599b310e.ini",
+        "size":  1655,
+        "hash":  "1044f6310eb4e62253c9d9e1ba3a9313599b310e"
+    },
+    {
+        "path":  "config/jei/client/default/jei-debug.ini",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/its-not-real-v1/d02dc7d7cf1c8ced3ef1f9253a0bbadb6580d56d.ini",
+        "size":  1174,
+        "hash":  "d02dc7d7cf1c8ced3ef1f9253a0bbadb6580d56d"
+    },
+    {
+        "path":  "config/jei/client/default/jei-mod-id-format.ini",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/its-not-real-v1/6106cc9c99906ea9da4854730887379ec1e8b256.ini",
+        "size":  863,
+        "hash":  "6106cc9c99906ea9da4854730887379ec1e8b256"
+    },
+    {
+        "path":  "config/konkrete/locals/de_de.local",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/its-not-real-v1/02adaf2602f1ba03a9352db3d10a6fac3a02aea5.local",
+        "size":  369,
+        "hash":  "02adaf2602f1ba03a9352db3d10a6fac3a02aea5"
+    },
+    {
+        "path":  "config/konkrete/locals/en_us.local",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/its-not-real-v1/42badc338e767559db38a67bd3e8020a92000e56.local",
+        "size":  426,
+        "hash":  "42badc338e767559db38a67bd3e8020a92000e56"
+    },
+    {
+        "path":  "config/konkrete/locals/pl_pl.local",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/its-not-real-v1/adf2ded54b4952ca83af26a1217e2c5db8ac1429.local",
+        "size":  313,
+        "hash":  "adf2ded54b4952ca83af26a1217e2c5db8ac1429"
+    },
+    {
+        "path":  "config/konkrete/locals/pt_br.local",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/its-not-real-v1/9c324fb4d33106366e6cbb5400c8c34f11539d34.local",
+        "size":  322,
+        "hash":  "9c324fb4d33106366e6cbb5400c8c34f11539d34"
+    },
+    {
+        "path":  "config/mezz_config/client/default/settings.ini",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/its-not-real-v1/37c6c10d605efbf78119e1fea0d6d0b06ba9ca77.ini",
+        "size":  1452,
+        "hash":  "37c6c10d605efbf78119e1fea0d6d0b06ba9ca77"
+    },
+    {
+        "path":  "config/voicechat/category-volumes.properties",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/its-not-real-v1/c9f8fd05a81e609071657f5c4c27d5cd377c5b12.properties",
+        "size":  46,
+        "hash":  "c9f8fd05a81e609071657f5c4c27d5cd377c5b12"
+    },
+    {
+        "path":  "config/voicechat/player-volumes.properties",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/its-not-real-v1/c77eeb6fb16c2844e9bbcf19667d30c9401212d5.properties",
+        "size":  44,
+        "hash":  "c77eeb6fb16c2844e9bbcf19667d30c9401212d5"
+    },
+    {
+        "path":  "config/voicechat/translations.properties",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/its-not-real-v1/383e00e7dd0d5f00daa2ffcfd24c939d255dc7e3.properties",
+        "size":  1182,
+        "hash":  "383e00e7dd0d5f00daa2ffcfd24c939d255dc7e3"
+    },
+    {
+        "path":  "config/voicechat/voicechat-client.properties",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/its-not-real-v1/59b5eaec3d7c50277c53791f77a3e85019803cad.properties",
+        "size":  5063,
+        "hash":  "59b5eaec3d7c50277c53791f77a3e85019803cad"
+    },
+    {
+        "path":  "config/voicechat/voicechat-server.properties",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/its-not-real-v1/7d34c5f1eea97f0f867a67963f77ae2dbfc25c4c.properties",
+        "size":  3214,
+        "hash":  "7d34c5f1eea97f0f867a67963f77ae2dbfc25c4c"
+    },
+    {
+        "path":  "config/xaero/lib/client.cfg",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/its-not-real-v1/45cccfb3eb8a7a784bd4c29539e5558445f90bcf.cfg",
+        "size":  26,
+        "hash":  "45cccfb3eb8a7a784bd4c29539e5558445f90bcf"
+    },
+    {
+        "path":  "config/xaero/lib/common.cfg",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/its-not-real-v1/8ae8d6ea0330bec2c0db28b109a12443708f1e7b.cfg",
+        "size":  236,
+        "hash":  "8ae8d6ea0330bec2c0db28b109a12443708f1e7b"
+    },
+    {
+        "path":  "config/xaero/lib/profiles/default.cfg",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/its-not-real-v1/253bac0f5181c8db8e488832c46a8d40018650cf.cfg",
+        "size":  121,
+        "hash":  "253bac0f5181c8db8e488832c46a8d40018650cf"
+    },
+    {
+        "path":  "config/xaero/lib/server_profiles/default.cfg",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/its-not-real-v1/8efdb5a6c4f4f41a36b531d54592321012491fb2.cfg",
+        "size":  75,
+        "hash":  "8efdb5a6c4f4f41a36b531d54592321012491fb2"
+    },
+    {
+        "path":  "config/xaero/minimap/client.cfg",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/its-not-real-v1/a18a4a75d6f033c35ecde56c14306760715a3a19.cfg",
+        "size":  235,
+        "hash":  "a18a4a75d6f033c35ecde56c14306760715a3a19"
+    },
+    {
+        "path":  "config/xaero/minimap/common.cfg",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/its-not-real-v1/de09f45b29b264432b80d34bb0c336bd552fb9ee.cfg",
+        "size":  147,
+        "hash":  "de09f45b29b264432b80d34bb0c336bd552fb9ee"
+    },
+    {
+        "path":  "config/xaero/minimap/default_radar_categories_client.json",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/its-not-real-v1/f53212e7f4a92618720786df4470715657238df3.json",
+        "size":  5531,
+        "hash":  "f53212e7f4a92618720786df4470715657238df3"
+    },
+    {
+        "path":  "config/xaero/minimap/default_radar_categories_server.json",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/its-not-real-v1/c247867b018103357eb4015059fe209cc562de51.json",
+        "size":  4597,
+        "hash":  "c247867b018103357eb4015059fe209cc562de51"
+    },
+    {
+        "path":  "config/xaero/minimap/profiles/default.cfg",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/its-not-real-v1/f2f6ac1fbc53ce3a08e002735fefd93bed2db8ab.cfg",
+        "size":  3825,
+        "hash":  "f2f6ac1fbc53ce3a08e002735fefd93bed2db8ab"
+    },
+    {
+        "path":  "config/xaero/minimap/profiles/info_display_config/default.cfg.txt",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/its-not-real-v1/2b8d12369471b57bfa6426254b2170bc8e6b3b88.txt",
+        "size":  684,
+        "hash":  "2b8d12369471b57bfa6426254b2170bc8e6b3b88"
+    },
+    {
+        "path":  "config/xaero/minimap/server_profiles/default.cfg",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/its-not-real-v1/8efdb5a6c4f4f41a36b531d54592321012491fb2.cfg",
+        "size":  75,
+        "hash":  "8efdb5a6c4f4f41a36b531d54592321012491fb2"
+    }
+]
