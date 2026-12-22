@@ -1,0 +1,27 @@
+[
+  {
+    "name": "The Broken Script",
+    "url": "https://matonu888.github.io/Delti-Launcher-Data/instances/broken-script.json",
+    "loader": {
+      "minecraft_version": "1.21.1",
+      "loader_type": "neoforge",
+      "loader_version": "21.1.172"
+    },
+    "verify": false,
+    "ignored": [
+      "saves",
+      "screenshots",
+      "logs",
+      "crash-reports",
+      "resourcepacks",
+      "shaderpacks",
+      "options.txt",
+      "servers.dat"
+    ],
+    "whitelistActive": false,
+    "whitelist": [],
+    "jvm_args": [],
+    "game_args": [],
+    "status": null
+  }
+]
