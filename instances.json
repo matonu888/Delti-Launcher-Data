@@ -35,12 +35,29 @@
     {
         "name": "Delta Games 2",
         "description": "Evento multijugador de Delta. Próximamente.",
-        "version": "",
+        "version": "1.0.0",
         "cover": "https://matonu888.github.io/Delti-Launcher-Data/assets/pronto/cover.webp",
         "icon": "https://matonu888.github.io/Delti-Launcher-Data/assets/pronto/icon-v2.webp",
         "locked": true,
         "whitelistActive": true,
         "whitelist": [],
-        "status": null
+        "status": null,
+        "url": "https://matonu888.github.io/Delti-Launcher-Data/instances/delta-games-2.json",
+        "loader": {
+            "minecraft_version": "1.20.1",
+            "loader_type": "forge",
+            "loader_version": "1.20.1-47.2.20"
+        },
+        "verify": false,
+        "ignored": [
+            "saves",
+            "logs",
+            "screenshots",
+            "crash-reports",
+            "options.txt",
+            "servers.dat"
+        ],
+        "jvm_args": [],
+        "game_args": []
     }
 ]

@@ -1,0 +1,56 @@
+[
+  {
+    "path": "mods/CMDCam_FORGE_v2.1.1_mc1.20.1.jar",
+    "url": "https://github.com/matonu888/Delti-Launcher-Data/releases/download/delta-games-2-v1.0.0/237b9d4ed8cb0272e7d4f18be54f349cd91f4fdf.jar",
+    "size": 134096,
+    "hash": "237b9d4ed8cb0272e7d4f18be54f349cd91f4fdf"
+  },
+  {
+    "path": "mods/CreativeCore_FORGE_v2.11.25_mc1.20.1.jar",
+    "url": "https://github.com/matonu888/Delti-Launcher-Data/releases/download/delta-games-2-v1.0.0/c6700d5b71cb9bd910079abb85f48d76bdafe6a9.jar",
+    "size": 1089361,
+    "hash": "c6700d5b71cb9bd910079abb85f48d76bdafe6a9"
+  },
+  {
+    "path": "mods/CustomPlayerModels-1.20-0.6.13a.jar",
+    "url": "https://github.com/matonu888/Delti-Launcher-Data/releases/download/delta-games-2-v1.0.0/078180b4f7d5eef0ec49764552c0b840fabe92f4.jar",
+    "size": 2238491,
+    "hash": "078180b4f7d5eef0ec49764552c0b840fabe92f4"
+  },
+  {
+    "path": "mods/CustomSkinLoader_ForgeActive-14.19.1.jar",
+    "url": "https://github.com/matonu888/Delti-Launcher-Data/releases/download/delta-games-2-v1.0.0/27845f67520078467ea0d3d8f223c93bcb62e222.jar",
+    "size": 147406,
+    "hash": "27845f67520078467ea0d3d8f223c93bcb62e222"
+  },
+  {
+    "path": "mods/Pehkui-3.7.12+1.20.1-forge.jar",
+    "url": "https://github.com/matonu888/Delti-Launcher-Data/releases/download/delta-games-2-v1.0.0/a4bddd7b7b5f526e84afd7af34a1a0ff29b4c412.jar",
+    "size": 475075,
+    "hash": "a4bddd7b7b5f526e84afd7af34a1a0ff29b4c412"
+  },
+  {
+    "path": "mods/ag_club-1.0.0-forge-1.20.1.jar",
+    "url": "https://github.com/matonu888/Delti-Launcher-Data/releases/download/delta-games-2-v1.0.0/2da5a11757f143d23839e544b18a96760bf0b47d.jar",
+    "size": 30087,
+    "hash": "2da5a11757f143d23839e544b18a96760bf0b47d"
+  },
+  {
+    "path": "mods/geckolib-forge-1.20.1-4.4.4.jar",
+    "url": "https://github.com/matonu888/Delti-Launcher-Data/releases/download/delta-games-2-v1.0.0/29dccfe1f985d3efdcd56d24ce4fe0ccc28cee7f.jar",
+    "size": 989964,
+    "hash": "29dccfe1f985d3efdcd56d24ce4fe0ccc28cee7f"
+  },
+  {
+    "path": "mods/plasmovoice-forge-1.20.1-2.0.10.jar",
+    "url": "https://github.com/matonu888/Delti-Launcher-Data/releases/download/delta-games-2-v1.0.0/25f0139cbd43c5e55084e2f10ee284dd91b83a91.jar",
+    "size": 11372011,
+    "hash": "25f0139cbd43c5e55084e2f10ee284dd91b83a91"
+  },
+  {
+    "path": "resourcepacks/Squid AG Games 2 TXT PACK.zip",
+    "url": "https://github.com/matonu888/Delti-Launcher-Data/releases/download/delta-games-2-v1.0.0/46ebf92e8ae9280d36216eb528420283f3cd626e.zip",
+    "size": 74258957,
+    "hash": "46ebf92e8ae9280d36216eb528420283f3cd626e"
+  }
+]
