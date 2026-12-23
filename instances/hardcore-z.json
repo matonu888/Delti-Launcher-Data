@@ -125,12 +125,6 @@
     "hash":  "4feef0651f1d57e7a1374122e00ed721df374817"
 },
 {
-    "path":  "mods/DistantHorizons-2.3.4-b-1.18.2-fabric-forge.jar",
-    "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/hardcore-z-v1-part-1/17f57dc73e9ddc79b74c715c950dd175267a8910.jar",
-    "size":  18534055,
-    "hash":  "17f57dc73e9ddc79b74c715c950dd175267a8910"
-},
-{
     "path":  "mods/dynamiclightsreforged-1.18.2_v1.3.3.jar",
     "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/hardcore-z-v1-part-1/1bcfd46c1952c6ca7ba854271828fe7e3d361883.jar",
     "size":  90953,
@@ -14091,4 +14085,10 @@
     "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/hardcore-z-dynamiclights-20261223-095258/4961285a9dd427917ecc12ea81b71cc1d9ce8a5d.jar",
     "size":  44634,
     "hash":  "4961285a9dd427917ecc12ea81b71cc1d9ce8a5d"
+},
+{
+    "path":  "mods/oculus-mc1.18.2-1.6.4.jar",
+    "url":  "https://cdn.modrinth.com/data/GchcoXML/versions/UynWw2df/oculus-mc1.18.2-1.6.4.jar",
+    "size":  3503276,
+    "hash":  "9bafc5d3069d533c49a19b6f5bdb53637a1d47c2"
 }]
