@@ -1,0 +1,698 @@
+[
+    {
+        "path":  "mods/anomaly_rephased-2.0.0b30.1-forge-1.19.2.jar",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/one-block-horror-v1.0.0/98b20142313d015105b088584542e638f68839cb.jar",
+        "size":  2867315,
+        "hash":  "98b20142313d015105b088584542e638f68839cb"
+    },
+    {
+        "path":  "mods/Apollyon v1.1.1 (Forge 1.19.2).jar",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/one-block-horror-v1.0.0/1e8261422c5d2d5c8e80f0303f1c15a4e208fc8e.jar",
+        "size":  9907762,
+        "hash":  "1e8261422c5d2d5c8e80f0303f1c15a4e208fc8e"
+    },
+    {
+        "path":  "mods/auto_mod_forge_-1.0.0-forge-1.19.2.jar",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/one-block-horror-v1.0.0/bf96f2c70ed974caea6789ed780ce17c28cd839e.jar",
+        "size":  6904,
+        "hash":  "bf96f2c70ed974caea6789ed780ce17c28cd839e"
+    },
+    {
+        "path":  "mods/betterfpsdist-1.19.2-4.1.jar",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/one-block-horror-v1.0.0/0dc6528d4e9208221485bc8fa6e0e5fdf427364e.jar",
+        "size":  17012,
+        "hash":  "0dc6528d4e9208221485bc8fa6e0e5fdf427364e"
+    },
+    {
+        "path":  "mods/cgm-forge-1.19.2-1.3.7.jar",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/one-block-horror-v1.0.0/0855d2d4712589473fd456b31afa38c6c5ff8592.jar",
+        "size":  1656454,
+        "hash":  "0855d2d4712589473fd456b31afa38c6c5ff8592"
+    },
+    {
+        "path":  "mods/cloth-config-8.3.134-forge.jar",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/one-block-horror-v1.0.0/e2a3a4e9eeae37b7e79aa8e72bb2834675fe4fe5.jar",
+        "size":  1176412,
+        "hash":  "e2a3a4e9eeae37b7e79aa8e72bb2834675fe4fe5"
+    },
+    {
+        "path":  "mods/Clumps-forge-1.19.2-9.0.0+14.jar",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/one-block-horror-v1.0.0/fa1ea47e0da5a219355bd5b6cf5df6e821b2baf8.jar",
+        "size":  19083,
+        "hash":  "fa1ea47e0da5a219355bd5b6cf5df6e821b2baf8"
+    },
+    {
+        "path":  "mods/collective-1.19.2-7.64.jar",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/one-block-horror-v1.0.0/3973b06887af84262f33a9e3b6927f61d4c918ff.jar",
+        "size":  618144,
+        "hash":  "3973b06887af84262f33a9e3b6927f61d4c918ff"
+    },
+    {
+        "path":  "mods/configured-2.1.1-1.19.2.jar",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/one-block-horror-v1.0.0/27e301553d9850386395bd199805999c3bd9184a.jar",
+        "size":  311480,
+        "hash":  "27e301553d9850386395bd199805999c3bd9184a"
+    },
+    {
+        "path":  "mods/corpse-forge-1.19.2-1.0.17.jar",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/one-block-horror-v1.0.0/189573225253699a14d334967f30aaba4c3ab002.jar",
+        "size":  242007,
+        "hash":  "189573225253699a14d334967f30aaba4c3ab002"
+    },
+    {
+        "path":  "mods/creeper_ore_forge_1.19.2-1.0.0.jar",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/one-block-horror-v1.0.0/f3270d99bfc808eb841f243ee7dd017ff07fe558.jar",
+        "size":  8361,
+        "hash":  "f3270d99bfc808eb841f243ee7dd017ff07fe558"
+    },
+    {
+        "path":  "mods/cupboard-1.19.2-2.6.jar",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/one-block-horror-v1.0.0/15ecda890cf08bcef7e4e6976d521a2bb8584a2e.jar",
+        "size":  24766,
+        "hash":  "15ecda890cf08bcef7e4e6976d521a2bb8584a2e"
+    },
+    {
+        "path":  "mods/DeathFinder-v4.1.2-1.19.2-Forge.jar",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/one-block-horror-v1.0.0/2c6819497206416e3cebdc363dc4375313b93849.jar",
+        "size":  84533,
+        "hash":  "2c6819497206416e3cebdc363dc4375313b93849"
+    },
+    {
+        "path":  "mods/dynamiclightsreforged-1.19.2_v1.4.0.jar",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/one-block-horror-v1.0.0/c0daf3672f980c4d9ed83dfbebce51b07956c5d0.jar",
+        "size":  90207,
+        "hash":  "c0daf3672f980c4d9ed83dfbebce51b07956c5d0"
+    },
+    {
+        "path":  "mods/Essential_1-5-0-1_forge_1-19-2.jar",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/one-block-horror-v1.0.0/40d87ef0e77ab3072160794b386262774dd90af8.jar",
+        "size":  51500615,
+        "hash":  "40d87ef0e77ab3072160794b386262774dd90af8"
+    },
+    {
+        "path":  "mods/exposure-1.19.2-1.6.0-forge.jar",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/one-block-horror-v1.0.0/18ae48ab15335b23dd97f932307c70ea1dda6637.jar",
+        "size":  1043663,
+        "hash":  "18ae48ab15335b23dd97f932307c70ea1dda6637"
+    },
+    {
+        "path":  "mods/fake_death_messages_forge-forge-1.19.2-1.0.0.jar",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/one-block-horror-v1.0.0/be06d3a11ebaaa6ee3192790df6693370118a812.jar",
+        "size":  949362,
+        "hash":  "be06d3a11ebaaa6ee3192790df6693370118a812"
+    },
+    {
+        "path":  "mods/fake_join_leave-forge-1.19.2-1.0.0.jar",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/one-block-horror-v1.0.0/7e48650a709378cb191157e9dff9a38a34beda60.jar",
+        "size":  18210,
+        "hash":  "7e48650a709378cb191157e9dff9a38a34beda60"
+    },
+    {
+        "path":  "mods/ferritecore-5.0.3-forge.jar",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/one-block-horror-v1.0.0/59245ec84ca1e3639237f5a04fe6f7556a9ec2bb.jar",
+        "size":  116824,
+        "hash":  "59245ec84ca1e3639237f5a04fe6f7556a9ec2bb"
+    },
+    {
+        "path":  "mods/framework-forge-1.19.2-0.7.12.jar",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/one-block-horror-v1.0.0/ea587fadaf4be71b7dc392029884b8018cf1610b.jar",
+        "size":  301078,
+        "hash":  "ea587fadaf4be71b7dc392029884b8018cf1610b"
+    },
+    {
+        "path":  "mods/From-The-Fog-1.19-v1.9.1-Forge-Fabric.jar",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/one-block-horror-v1.0.0/8b8adfaea713ec953891f785500c513db3f7f283.jar",
+        "size":  10952682,
+        "hash":  "8b8adfaea713ec953891f785500c513db3f7f283"
+    },
+    {
+        "path":  "mods/geckolib-forge-1.19-3.1.40.jar",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/one-block-horror-v1.0.0/92a447e19afe1a23a33219f5428b2198a58094f4.jar",
+        "size":  2938383,
+        "hash":  "92a447e19afe1a23a33219f5428b2198a58094f4"
+    },
+    {
+        "path":  "mods/GeckoLibOculusCompat-Forge-1.0.1.jar",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/one-block-horror-v1.0.0/d5c91ae0cfade2672bf00628721da661a59930c5.jar",
+        "size":  6239,
+        "hash":  "d5c91ae0cfade2672bf00628721da661a59930c5"
+    },
+    {
+        "path":  "mods/goat_man-1.19.2-3.1.jar",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/one-block-horror-v1.0.0/8c5effe5ff30dd562af40687eb6c7c4f636cb6c8.jar",
+        "size":  3550710,
+        "hash":  "8c5effe5ff30dd562af40687eb6c7c4f636cb6c8"
+    },
+    {
+        "path":  "mods/horror_messages-1.0.0-forge-1.19.2.jar",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/one-block-horror-v1.0.0/c879a7b95599b6ab3cc297cbb200164a6c4d6856.jar",
+        "size":  21172,
+        "hash":  "c879a7b95599b6ab3cc297cbb200164a6c4d6856"
+    },
+    {
+        "path":  "mods/horror_responses_forge-1.0.1-forge-1.19.2.jar",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/one-block-horror-v1.0.0/bbfb59c4bb649f8af1ef5c066fcb8856ab7ddeed.jar",
+        "size":  1161379,
+        "hash":  "bbfb59c4bb649f8af1ef5c066fcb8856ab7ddeed"
+    },
+    {
+        "path":  "mods/irritator-1.8_Mini-Update.jar",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/one-block-horror-v1.0.0/78773861cde4ee98f32bda05e06eb93ba8820fc7.jar",
+        "size":  4961927,
+        "hash":  "78773861cde4ee98f32bda05e06eb93ba8820fc7"
+    },
+    {
+        "path":  "mods/Jade-1.19.1-forge-8.9.2.jar",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/one-block-horror-v1.0.0/2b56ea1b7ee6e20cea675427d8c87f115a44fcff.jar",
+        "size":  429175,
+        "hash":  "2b56ea1b7ee6e20cea675427d8c87f115a44fcff"
+    },
+    {
+        "path":  "mods/jei-1.19.2-forge-11.6.0.1019.jar",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/one-block-horror-v1.0.0/cd88178eb2ebc964ee86885585cb3f916eb9a910.jar",
+        "size":  1090832,
+        "hash":  "cd88178eb2ebc964ee86885585cb3f916eb9a910"
+    },
+    {
+        "path":  "mods/justzoom_forge_2.1.1_MC_1.19.2.jar",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/one-block-horror-v1.0.0/a8295cef8eff68eae67da2a5ed481cfa5054535e.jar",
+        "size":  214429,
+        "hash":  "a8295cef8eff68eae67da2a5ed481cfa5054535e"
+    },
+    {
+        "path":  "mods/konkrete_forge_1.8.0_MC_1.19-1.19.2.jar",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/one-block-horror-v1.0.0/07104e7697fc0d9dc8bb2addb252cdaf1f7a973c.jar",
+        "size":  628963,
+        "hash":  "07104e7697fc0d9dc8bb2addb252cdaf1f7a973c"
+    },
+    {
+        "path":  "mods/MOKEYneedsGeckoLib.jar",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/one-block-horror-v1.0.0/6c26e4edcc97d40322085118224b2e76526a1ce8.jar",
+        "size":  2810867,
+        "hash":  "6c26e4edcc97d40322085118224b2e76526a1ce8"
+    },
+    {
+        "path":  "mods/more_thunder_forge-1.0.0-1.19.2.jar",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/one-block-horror-v1.0.0/8b038c30f7186d45d7bf351707dc436621ae211c.jar",
+        "size":  17318,
+        "hash":  "8b038c30f7186d45d7bf351707dc436621ae211c"
+    },
+    {
+        "path":  "mods/notenoughcrashes-5.0.0+1.19.2-forge.jar",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/one-block-horror-v1.0.0/6dfd0ca5c64e0d9a2b2c6a7a6982c8c59a3c5c37.jar",
+        "size":  154996,
+        "hash":  "6dfd0ca5c64e0d9a2b2c6a7a6982c8c59a3c5c37"
+    },
+    {
+        "path":  "mods/oculus-mc1.19.2-1.6.9a.jar",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/one-block-horror-v1.0.0/be4e14cb03ba5c931f8b73323ee8893ff5a2dd4b.jar",
+        "size":  3503720,
+        "hash":  "be4e14cb03ba5c931f8b73323ee8893ff5a2dd4b"
+    },
+    {
+        "path":  "mods/PuzzlesLib-v4.4.3-1.19.2-Forge.jar",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/one-block-horror-v1.0.0/ad531f214a2def16ff670cc94c0ea2ab40773b09.jar",
+        "size":  395272,
+        "hash":  "ad531f214a2def16ff670cc94c0ea2ab40773b09"
+    },
+    {
+        "path":  "mods/random_advancement-forge-1.19.2-1.0.0.jar",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/one-block-horror-v1.0.0/7c93b079c5499c7f866e5c93a1204e5e555dfe16.jar",
+        "size":  945138,
+        "hash":  "7c93b079c5499c7f866e5c93a1204e5e555dfe16"
+    },
+    {
+        "path":  "mods/rubidium-mc1.19.2-0.6.2c.jar",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/one-block-horror-v1.0.0/e67ef350e8247d83b33459dae8951f396ae341df.jar",
+        "size":  1407451,
+        "hash":  "e67ef350e8247d83b33459dae8951f396ae341df"
+    },
+    {
+        "path":  "mods/rubidium_extras-1.19.2_v1.4.3.jar",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/one-block-horror-v1.0.0/295d558c7efa08793e88cacce398bb5c4991a2b3.jar",
+        "size":  63223,
+        "hash":  "295d558c7efa08793e88cacce398bb5c4991a2b3"
+    },
+    {
+        "path":  "mods/skinlayers3d-forge-1.11.2-mc1.19.2.jar",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/one-block-horror-v1.0.0/c31b2d4a61f4d4764c14383cb9b4015019b01e5c.jar",
+        "size":  2159238,
+        "hash":  "c31b2d4a61f4d4764c14383cb9b4015019b01e5c"
+    },
+    {
+        "path":  "mods/spiderstpo-1.19.2-2.0.4.jar",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/one-block-horror-v1.0.0/bace4be820fdccfee60621eb00b846e432686b10.jar",
+        "size":  110190,
+        "hash":  "bace4be820fdccfee60621eb00b846e432686b10"
+    },
+    {
+        "path":  "mods/steve_dweller-1.19.2-1.7.0.jar",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/one-block-horror-v1.0.0/392e9542277c75e331781f48530f5d8ae666e848.jar",
+        "size":  1770286,
+        "hash":  "392e9542277c75e331781f48530f5d8ae666e848"
+    },
+    {
+        "path":  "mods/suspicious_diamonds_forge_1.19.2-1.0.0.jar",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/one-block-horror-v1.0.0/fee14a766dd9bb723b660a15ac9d308ac948c605.jar",
+        "size":  6780,
+        "hash":  "fee14a766dd9bb723b660a15ac9d308ac948c605"
+    },
+    {
+        "path":  "mods/tacz-1.19.2-1.1.4-hotfix-all.jar",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/one-block-horror-v1.0.0/244805671b9d359255ec86b7c3207bb3b26d07fc.jar",
+        "size":  39143619,
+        "hash":  "244805671b9d359255ec86b7c3207bb3b26d07fc"
+    },
+    {
+        "path":  "mods/The-Man-From-The-Fog-1.3-1.19.2.jar",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/one-block-horror-v1.0.0/8e6ad9e10ab85c1f1e2199a04d280388d24804ee.jar",
+        "size":  7551706,
+        "hash":  "8e6ad9e10ab85c1f1e2199a04d280388d24804ee"
+    },
+    {
+        "path":  "mods/the_famished-1.19.2-1.0.1.jar",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/one-block-horror-v1.0.0/e73ac56f1083b2e2107d94c29c1b9ce30da2c4a1.jar",
+        "size":  3478762,
+        "hash":  "e73ac56f1083b2e2107d94c29c1b9ce30da2c4a1"
+    },
+    {
+        "path":  "mods/the_knocker-1.4.0a-forge-1.19.2.jar",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/one-block-horror-v1.0.0/67c396d4f708698919e82fcff366c57972f99352.jar",
+        "size":  498216,
+        "hash":  "67c396d4f708698919e82fcff366c57972f99352"
+    },
+    {
+        "path":  "mods/the_masked-5.2.0-1.19.2.jar",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/one-block-horror-v1.0.0/0fb78d195d4c7aac9f4b421413848d6be8fcf52a.jar",
+        "size":  6797004,
+        "hash":  "0fb78d195d4c7aac9f4b421413848d6be8fcf52a"
+    },
+    {
+        "path":  "mods/travelersbackpack-forge-1.19.2-8.2.41.jar",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/one-block-horror-v1.0.0/2b1198a1557373526d30791ade7d6d69b0cd6e21.jar",
+        "size":  891873,
+        "hash":  "2b1198a1557373526d30791ade7d6d69b0cd6e21"
+    },
+    {
+        "path":  "mods/treeharvester-1.19.2-8.7.jar",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/one-block-horror-v1.0.0/8d3d6678fbf4cc122d3e9f30d1da41ce7c5d7108.jar",
+        "size":  82948,
+        "hash":  "8d3d6678fbf4cc122d3e9f30d1da41ce7c5d7108"
+    },
+    {
+        "path":  "mods/unstable_workstations_forge_1.19.2-1.0.0.jar",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/one-block-horror-v1.0.0/390cef87fdcfe454ba5dc74dd44a8a5aa56363c9.jar",
+        "size":  6774,
+        "hash":  "390cef87fdcfe454ba5dc74dd44a8a5aa56363c9"
+    },
+    {
+        "path":  "mods/voicechat-forge-1.19.2-2.6.20.jar",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/one-block-horror-v1.0.0/a85744b312f8b3eae006c07b4580232fcda3398b.jar",
+        "size":  5350570,
+        "hash":  "a85744b312f8b3eae006c07b4580232fcda3398b"
+    },
+    {
+        "path":  "mods/welcomemessage-1.19.2-2.4.jar",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/one-block-horror-v1.0.0/84d5e3a1201c7a57d80cd4f66c022ab15b982099.jar",
+        "size":  23688,
+        "hash":  "84d5e3a1201c7a57d80cd4f66c022ab15b982099"
+    },
+    {
+        "path":  "mods/WhisperingSpirits-forge-1.19.2-v1.4.0.jar",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/one-block-horror-v1.0.0/626ba543e076e732df3e5f73253ba3c76d21d19b.jar",
+        "size":  1937648,
+        "hash":  "626ba543e076e732df3e5f73253ba3c76d21d19b"
+    },
+    {
+        "path":  "mods/[1.19.2] SecurityCraft v1.9.6.1.jar",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/one-block-horror-v1.0.0/578fe88e89071a59557227f39acc2efd192996d2.jar",
+        "size":  3664060,
+        "hash":  "578fe88e89071a59557227f39acc2efd192996d2"
+    },
+    {
+        "path":  "config/betterfpsdist.json",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/one-block-horror-v1.0.0/a8a3ac914621f57e3e1f123526fe029b30559988.json",
+        "size":  168,
+        "hash":  "a8a3ac914621f57e3e1f123526fe029b30559988"
+    },
+    {
+        "path":  "config/cantbreathe_asphyxiation.toml",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/one-block-horror-v1.0.0/feae499a6aa0b32474ec4e935d4a69c2f1e18cdb.toml",
+        "size":  2489,
+        "hash":  "feae499a6aa0b32474ec4e935d4a69c2f1e18cdb"
+    },
+    {
+        "path":  "config/cgm-client.toml",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/one-block-horror-v1.0.0/f9a30b1fbd02b4a45c259da0b482d2afd0b3d4cb.toml",
+        "size":  3709,
+        "hash":  "f9a30b1fbd02b4a45c259da0b482d2afd0b3d4cb"
+    },
+    {
+        "path":  "config/cgm-common.toml",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/one-block-horror-v1.0.0/cb4b97c42c26113350e273f89d059abc84b5d52b.toml",
+        "size":  6904,
+        "hash":  "cb4b97c42c26113350e273f89d059abc84b5d52b"
+    },
+    {
+        "path":  "config/collective.json5",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/one-block-horror-v1.0.0/840adf33852578f239021004dd2412c8cf6c3f58.json5",
+        "size":  960,
+        "hash":  "840adf33852578f239021004dd2412c8cf6c3f58"
+    },
+    {
+        "path":  "config/configured-client.toml",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/one-block-horror-v1.0.0/03918408024251d5d449f35c578602407329405a.toml",
+        "size":  447,
+        "hash":  "03918408024251d5d449f35c578602407329405a"
+    },
+    {
+        "path":  "config/cupboard.json",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/one-block-horror-v1.0.0/cfa60cb9fc1260b3c92e2eb08ac7e0d4d13274f5.json",
+        "size":  1090,
+        "hash":  "cfa60cb9fc1260b3c92e2eb08ac7e0d4d13274f5"
+    },
+    {
+        "path":  "config/deathfinder-client.toml",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/one-block-horror-v1.0.0/2b0bbdb440b63561b436a12621d13edcc884a12b.toml",
+        "size":  82,
+        "hash":  "2b0bbdb440b63561b436a12621d13edcc884a12b"
+    },
+    {
+        "path":  "config/deathfinder-server.toml",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/one-block-horror-v1.0.0/281ba961c68fd2f04ff0ff36357bc5dc2319e7b2.toml",
+        "size":  1590,
+        "hash":  "281ba961c68fd2f04ff0ff36357bc5dc2319e7b2"
+    },
+    {
+        "path":  "config/dynamic_lights_reforged.toml",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/one-block-horror-v1.0.0/bc2960004e4aff892ac9ce072ffd6ae87192c465.toml",
+        "size":  301,
+        "hash":  "bc2960004e4aff892ac9ce072ffd6ae87192c465"
+    },
+    {
+        "path":  "config/exposure-client.toml",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/one-block-horror-v1.0.0/e830751d9b655a99107d8f1a9b15288ed17278f5.toml",
+        "size":  2594,
+        "hash":  "e830751d9b655a99107d8f1a9b15288ed17278f5"
+    },
+    {
+        "path":  "config/exposure-common.toml",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/one-block-horror-v1.0.0/f085dfa9529f6ac132b2ef741927ab1f938ad0da.toml",
+        "size":  2193,
+        "hash":  "f085dfa9529f6ac132b2ef741927ab1f938ad0da"
+    },
+    {
+        "path":  "config/ferritecore-mixin.toml",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/one-block-horror-v1.0.0/60c10e465a884efec5ff7e791e124308f7a8a890.toml",
+        "size":  1399,
+        "hash":  "60c10e465a884efec5ff7e791e124308f7a8a890"
+    },
+    {
+        "path":  "config/fml.toml",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/one-block-horror-v1.0.0/1cf6c38ff6790b3eba43bfad93af73ba0d082eb7.toml",
+        "size":  309,
+        "hash":  "1cf6c38ff6790b3eba43bfad93af73ba0d082eb7"
+    },
+    {
+        "path":  "config/forge-client.toml",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/one-block-horror-v1.0.0/60898afe19b4f016b4deae11f889fca7c81d4d74.toml",
+        "size":  1107,
+        "hash":  "60898afe19b4f016b4deae11f889fca7c81d4d74"
+    },
+    {
+        "path":  "config/forge-common.toml",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/one-block-horror-v1.0.0/f76722c529494d7b78ab5ad607fff4463866673b.toml",
+        "size":  566,
+        "hash":  "f76722c529494d7b78ab5ad607fff4463866673b"
+    },
+    {
+        "path":  "config/forge-resource-caching.toml",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/one-block-horror-v1.0.0/d14d4fec6929e794e0ddaa8598023655e9973b17.toml",
+        "size":  637,
+        "hash":  "d14d4fec6929e794e0ddaa8598023655e9973b17"
+    },
+    {
+        "path":  "config/horrormessagesconfig.json",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/one-block-horror-v1.0.0/1f04f697bf52c33c3f57887a6be4cce1ff8f172b.json",
+        "size":  1190,
+        "hash":  "1f04f697bf52c33c3f57887a6be4cce1ff8f172b"
+    },
+    {
+        "path":  "config/knocker.toml",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/one-block-horror-v1.0.0/872c502db37f6e3f3922a9df54c4504a79ea9a49.toml",
+        "size":  294,
+        "hash":  "872c502db37f6e3f3922a9df54c4504a79ea9a49"
+    },
+    {
+        "path":  "config/man.toml",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/one-block-horror-v1.0.0/028a2523e4959f9507f12cc39c742822bd4a6429.toml",
+        "size":  2232,
+        "hash":  "028a2523e4959f9507f12cc39c742822bd4a6429"
+    },
+    {
+        "path":  "config/notenoughanimations.json",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/one-block-horror-v1.0.0/39831916bf7ef15aeff9349bbf71550ef4abbf9c.json",
+        "size":  2384,
+        "hash":  "39831916bf7ef15aeff9349bbf71550ef4abbf9c"
+    },
+    {
+        "path":  "config/notenoughcrashes.json",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/one-block-horror-v1.0.0/f3acc1e5a92b37f36bd1e2e5ef219dca920539d0.json",
+        "size":  533,
+        "hash":  "f3acc1e5a92b37f36bd1e2e5ef219dca920539d0"
+    },
+    {
+        "path":  "config/oculus.properties",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/one-block-horror-v1.0.0/c59e63c9be4465a68b95c0d0813fc80edc758df1.properties",
+        "size":  276,
+        "hash":  "c59e63c9be4465a68b95c0d0813fc80edc758df1"
+    },
+    {
+        "path":  "config/rubidium-mixins.properties",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/one-block-horror-v1.0.0/5656ec2a84545a98f28a695a2c73d2e47da15860.properties",
+        "size":  268,
+        "hash":  "5656ec2a84545a98f28a695a2c73d2e47da15860"
+    },
+    {
+        "path":  "config/rubidium-options.json",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/one-block-horror-v1.0.0/c3bdcba367af570ae4283c4f609e37864900cfee.json",
+        "size":  690,
+        "hash":  "c3bdcba367af570ae4283c4f609e37864900cfee"
+    },
+    {
+        "path":  "config/rubidium_extras.toml",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/one-block-horror-v1.0.0/9be869c2cc69017b9a2ad2378b94c1b0f9652562.toml",
+        "size":  1917,
+        "hash":  "9be869c2cc69017b9a2ad2378b94c1b0f9652562"
+    },
+    {
+        "path":  "config/securitycraft-client.toml",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/one-block-horror-v1.0.0/930117261d4b4e8e00e25e996bfbc27d127ed25a.toml",
+        "size":  639,
+        "hash":  "930117261d4b4e8e00e25e996bfbc27d127ed25a"
+    },
+    {
+        "path":  "config/skinlayers.json",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/one-block-horror-v1.0.0/734feeda8583394bbc92acb6c17281857668a284.json",
+        "size":  430,
+        "hash":  "734feeda8583394bbc92acb6c17281857668a284"
+    },
+    {
+        "path":  "config/tacz-client.toml",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/one-block-horror-v1.0.0/332f47c4c1ee0b8a3d7ede1fff11da9923b7dd1d.toml",
+        "size":  2099,
+        "hash":  "332f47c4c1ee0b8a3d7ede1fff11da9923b7dd1d"
+    },
+    {
+        "path":  "config/tacz-common.toml",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/one-block-horror-v1.0.0/ae0f7382cb610f60d8b7ea3e487d514491a8ec3e.toml",
+        "size":  1805,
+        "hash":  "ae0f7382cb610f60d8b7ea3e487d514491a8ec3e"
+    },
+    {
+        "path":  "config/transition.json",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/one-block-horror-v1.0.0/8b50cd4b9956dc3443acd38e47f80e23ff7712f5.json",
+        "size":  97,
+        "hash":  "8b50cd4b9956dc3443acd38e47f80e23ff7712f5"
+    },
+    {
+        "path":  "config/travelersbackpack-client.toml",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/one-block-horror-v1.0.0/a3462c2caf8b6b881ba9a0188407c4a28fdcdc76.toml",
+        "size":  1058,
+        "hash":  "a3462c2caf8b6b881ba9a0188407c4a28fdcdc76"
+    },
+    {
+        "path":  "config/travelersbackpack-common.toml",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/one-block-horror-v1.0.0/07b203dbbf52d8605153f2cd5732bc23be422ffd.toml",
+        "size":  7357,
+        "hash":  "07b203dbbf52d8605153f2cd5732bc23be422ffd"
+    },
+    {
+        "path":  "config/treeharvester.json5",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/one-block-horror-v1.0.0/a140dc8b2aec5c64eddc79d9724ac1834a334e8f.json5",
+        "size":  2687,
+        "hash":  "a140dc8b2aec5c64eddc79d9724ac1834a334e8f"
+    },
+    {
+        "path":  "config/trender.json",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/one-block-horror-v1.0.0/8b2dd1fd2ca9c7dc83354cd2c649c486864cea76.json",
+        "size":  44,
+        "hash":  "8b2dd1fd2ca9c7dc83354cd2c649c486864cea76"
+    },
+    {
+        "path":  "config/welcomemessage.json5",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/one-block-horror-v1.0.0/9f255a24792887f45db742523aa7a3c7adaa3f68.json5",
+        "size":  1864,
+        "hash":  "9f255a24792887f45db742523aa7a3c7adaa3f68"
+    },
+    {
+        "path":  "config/jade/hide-blocks-1902.json",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/one-block-horror-v1.0.0/4687cf45914c45a4a67441d1f440d7d89d0f6281.json",
+        "size":  207,
+        "hash":  "4687cf45914c45a4a67441d1f440d7d89d0f6281"
+    },
+    {
+        "path":  "config/jade/hide-entities-1902.json",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/one-block-horror-v1.0.0/ca876be3206b85815d7f1b507ba1963d2ea14481.json",
+        "size":  250,
+        "hash":  "ca876be3206b85815d7f1b507ba1963d2ea14481"
+    },
+    {
+        "path":  "config/jade/jade.json",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/one-block-horror-v1.0.0/9003d3331cb93428167d19c3ed995763b4ac3734.json",
+        "size":  1829,
+        "hash":  "9003d3331cb93428167d19c3ed995763b4ac3734"
+    },
+    {
+        "path":  "config/jade/plugins.json",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/one-block-horror-v1.0.0/e93b7395fb4af235dd496ee926c95c9b9a4bfc31.json",
+        "size":  1746,
+        "hash":  "e93b7395fb4af235dd496ee926c95c9b9a4bfc31"
+    },
+    {
+        "path":  "config/jade/sort-order.json",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/one-block-horror-v1.0.0/f978656b052d382874d2bc5a14cab65a73043bd2.json",
+        "size":  2726,
+        "hash":  "f978656b052d382874d2bc5a14cab65a73043bd2"
+    },
+    {
+        "path":  "config/jei/ingredient-list-mod-sort-order.ini",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/one-block-horror-v1.0.0/251e9d2e7b07cf9601dc1a0cebe683d9fe623e8b.ini",
+        "size":  283,
+        "hash":  "251e9d2e7b07cf9601dc1a0cebe683d9fe623e8b"
+    },
+    {
+        "path":  "config/jei/ingredient-list-type-sort-order.ini",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/one-block-horror-v1.0.0/dc48be3ecfb2cd9c06a53712b3044f8123a6c06e.ini",
+        "size":  74,
+        "hash":  "dc48be3ecfb2cd9c06a53712b3044f8123a6c06e"
+    },
+    {
+        "path":  "config/jei/jei-client.ini",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/one-block-horror-v1.0.0/bf41efd049a47218c26d28b6c88222a0bab76ac7.ini",
+        "size":  4685,
+        "hash":  "bf41efd049a47218c26d28b6c88222a0bab76ac7"
+    },
+    {
+        "path":  "config/jei/jei-colors.ini",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/one-block-horror-v1.0.0/c973cab829ccdc4dd2d0f56ebd27b10e33678ad4.ini",
+        "size":  1337,
+        "hash":  "c973cab829ccdc4dd2d0f56ebd27b10e33678ad4"
+    },
+    {
+        "path":  "config/jei/jei-debug.ini",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/one-block-horror-v1.0.0/d7f78b145773baf483733330fe24c75824a848ab.ini",
+        "size":  245,
+        "hash":  "d7f78b145773baf483733330fe24c75824a848ab"
+    },
+    {
+        "path":  "config/jei/jei-mod-id-format.ini",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/one-block-horror-v1.0.0/deff4edb19c6e15cc79c24d043e7cadc21adbfe7.ini",
+        "size":  416,
+        "hash":  "deff4edb19c6e15cc79c24d043e7cadc21adbfe7"
+    },
+    {
+        "path":  "config/jei/recipe-category-sort-order.ini",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/one-block-horror-v1.0.0/d9833e54a19988e0d903ff77fa48f29432c85d65.ini",
+        "size":  455,
+        "hash":  "d9833e54a19988e0d903ff77fa48f29432c85d65"
+    },
+    {
+        "path":  "config/justzoom/config.txt",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/one-block-horror-v1.0.0/f40073524bb4bd11c01f04d0b1cbfacf7e5e6b00.txt",
+        "size":  474,
+        "hash":  "f40073524bb4bd11c01f04d0b1cbfacf7e5e6b00"
+    },
+    {
+        "path":  "config/konkrete/locals/de_de.local",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/one-block-horror-v1.0.0/02adaf2602f1ba03a9352db3d10a6fac3a02aea5.local",
+        "size":  369,
+        "hash":  "02adaf2602f1ba03a9352db3d10a6fac3a02aea5"
+    },
+    {
+        "path":  "config/konkrete/locals/en_us.local",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/one-block-horror-v1.0.0/42badc338e767559db38a67bd3e8020a92000e56.local",
+        "size":  426,
+        "hash":  "42badc338e767559db38a67bd3e8020a92000e56"
+    },
+    {
+        "path":  "config/konkrete/locals/pl_pl.local",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/one-block-horror-v1.0.0/adf2ded54b4952ca83af26a1217e2c5db8ac1429.local",
+        "size":  313,
+        "hash":  "adf2ded54b4952ca83af26a1217e2c5db8ac1429"
+    },
+    {
+        "path":  "config/konkrete/locals/pt_br.local",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/one-block-horror-v1.0.0/9c324fb4d33106366e6cbb5400c8c34f11539d34.local",
+        "size":  322,
+        "hash":  "9c324fb4d33106366e6cbb5400c8c34f11539d34"
+    },
+    {
+        "path":  "config/treeharvester/harvestable_axe_blacklist.txt",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/one-block-horror-v1.0.0/a668322cfcf5f61b9d173f4b96aa76cab1c3cf3e.txt",
+        "size":  252,
+        "hash":  "a668322cfcf5f61b9d173f4b96aa76cab1c3cf3e"
+    },
+    {
+        "path":  "config/voicechat/translations.properties",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/one-block-horror-v1.0.0/383e00e7dd0d5f00daa2ffcfd24c939d255dc7e3.properties",
+        "size":  1182,
+        "hash":  "383e00e7dd0d5f00daa2ffcfd24c939d255dc7e3"
+    },
+    {
+        "path":  "resourcepacks/Aimz - Better Crosshair.zip",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/one-block-horror-v1.0.0/7992e56ad666d830c43cb3ec5a08c0d089917ada.zip",
+        "size":  15407,
+        "hash":  "7992e56ad666d830c43cb3ec5a08c0d089917ada"
+    },
+    {
+        "path":  "resourcepacks/Lower Shield.zip",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/one-block-horror-v1.0.0/b9f51386e4bcac7f402c15ea9fd4194c05b6dfc3.zip",
+        "size":  9491,
+        "hash":  "b9f51386e4bcac7f402c15ea9fd4194c05b6dfc3"
+    },
+    {
+        "path":  "resourcepacks/LowOnFire_1.19.zip",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/one-block-horror-v1.0.0/d38b5e575f73ef5063a2c051516403ba6a43daff.zip",
+        "size":  49397,
+        "hash":  "d38b5e575f73ef5063a2c051516403ba6a43daff"
+    },
+    {
+        "path":  "resourcepacks/TZP_1.19.2_2.6.zip",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/one-block-horror-v1.0.0/e3f8e690357c0636c631e53816cd082551bdec75.zip",
+        "size":  14496927,
+        "hash":  "e3f8e690357c0636c631e53816cd082551bdec75"
+    },
+    {
+        "path":  "shaderpacks/ComplementaryReimagined_r5.8.1.zip",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/one-block-horror-v1.0.0/5a021081f0178ed91dd911194071465ab0a4348b.zip",
+        "size":  546925,
+        "hash":  "5a021081f0178ed91dd911194071465ab0a4348b"
+    },
+    {
+        "path":  "shaderpacks/Mellow Shader v3.2.zip",
+        "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/one-block-horror-v1.0.0/1dafdeb90ea0ba507a27ecdd0217d0f6f44a2d77.zip",
+        "size":  629784,
+        "hash":  "1dafdeb90ea0ba507a27ecdd0217d0f6f44a2d77"
+    }
+]
