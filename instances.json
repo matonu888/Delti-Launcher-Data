@@ -43,7 +43,7 @@
     "version":  "1.0.0",
     "cover":  "https://matonu888.github.io/Delti-Launcher-Data/assets/hardcore-z/cover.png",
     "icon":  "https://matonu888.github.io/Delti-Launcher-Data/assets/hardcore-z/icon.png",
-    "url":  "https://matonu888.github.io/Delti-Launcher-Data/instances/hardcore-z.json",
+    "url":  "https://matonu888.github.io/Delti-Launcher-Data/instances/hardcore-z.json?v=2",
     "loader":  {
                    "loader_version":  "1.18.2-40.2.21",
                    "loader_type":  "forge",
