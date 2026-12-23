@@ -1266,9 +1266,9 @@
 },
 {
     "path":  "config/fancymenu/customization/title_screen_layout.txt",
-    "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/hardcore-z-v1-part-1/23dfab2112593204d20b850ab9477c09c006884d.txt",
-    "size":  23467,
-    "hash":  "23dfab2112593204d20b850ab9477c09c006884d"
+    "url":  "https://github.com/matonu888/Delti-Launcher-Data/releases/download/hardcore-z-layout-20261223-095226/bdcf4ebe00163c0a4fae91df05d64a5e3f08de9b.txt",
+    "size":  21424,
+    "hash":  "bdcf4ebe00163c0a4fae91df05d64a5e3f08de9b"
 },
 {
     "path":  "config/fancymenu/layout_editor/widgets/element_layer_control.lewidget",
