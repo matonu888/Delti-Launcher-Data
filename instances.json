@@ -1,11 +1,10 @@
-[
-{
+[{
     "name":  "It\u0027s Not Real",
     "description":  "No estÃ¡s solo. Algo te observa.",
     "version":  "2.0.1",
     "cover":  "https://matonu888.github.io/Delti-Launcher-Data/assets/its-not-real/cover.webp",
     "icon":  "https://matonu888.github.io/Delti-Launcher-Data/assets/its-not-real/icon.png",
-    "url": "https://matonu888.github.io/Delti-Launcher-Data/instances/its-not-real.json?v=1105000",
+    "url":  "https://matonu888.github.io/Delti-Launcher-Data/instances/its-not-real.json?v=1105000",
     "loader":  {
                    "minecraft_version":  "1.21.1",
                    "loader_type":  "neoforge",
@@ -37,5 +36,42 @@
                    "ip":  "dpcitsnotreal.seedloaf.gg",
                    "port":  56504
                }
-}
-]
+},
+{
+    "name":  "Hardcore Z III",
+    "description":  "Sobrevive al apocalipsis zombie. Explora, consigue recursos y lucha por tu supervivencia.",
+    "version":  "1.0.0",
+    "cover":  "https://matonu888.github.io/Delti-Launcher-Data/assets/hardcore-z/cover.png",
+    "icon":  "https://matonu888.github.io/Delti-Launcher-Data/assets/hardcore-z/icon.png",
+    "url":  "https://matonu888.github.io/Delti-Launcher-Data/instances/hardcore-z.json",
+    "loader":  {
+                   "loader_version":  "40.2.21",
+                   "loader_type":  "forge",
+                   "minecraft_version":  "1.18.2"
+               },
+    "verify":  false,
+    "ignored":  [
+                    "saves",
+                    "logs",
+                    "screenshots",
+                    "crash-reports",
+                    "options.txt",
+                    "servers.dat",
+                    "fancymenu_data"
+                ],
+    "whitelistActive":  false,
+    "whitelist":  [
+
+                  ],
+    "jvm_args":  [
+
+                 ],
+    "game_args":  [
+
+                  ],
+    "status":  {
+                   "port":  51034,
+                   "ip":  "edu-herbert.tun.ply.gg",
+                   "nameServer":  "Hardcore Z III"
+               }
+}]
