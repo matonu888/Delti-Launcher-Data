@@ -1,35 +1,41 @@
 [
-  {
-    "name": "It's Not Real",
-    "description": "No estás solo. Algo te observa.",
-    "version": "2.0.1",
-    "cover": "https://matonu888.github.io/Delti-Launcher-Data/assets/its-not-real/cover.webp",
-    "icon": "https://matonu888.github.io/Delti-Launcher-Data/assets/its-not-real/icon.png",
-    "url": "https://matonu888.github.io/Delti-Launcher-Data/instances/its-not-real.json",
-    "loader": {
-      "minecraft_version": "1.21.1",
-      "loader_type": "neoforge",
-      "loader_version": "21.1.268"
-    },
-    "verify": false,
-    "ignored": [
-      "saves",
-      "logs",
-      "screenshots",
-      "crash-reports",
-      "options.txt",
-      "servers.dat",
-      "fancymenu_data",
-      "xaero"
-    ],
-    "whitelistActive": false,
-    "whitelist": [],
-    "jvm_args": [],
-    "game_args": [],
-    "status": {
-        "nameServer": "It's Not Real",
-        "ip": "dpcitsnotreal.seedloaf.gg",
-        "port": 25565
-    }
-  }
+{
+    "name":  "It\u0027s Not Real",
+    "description":  "No estÃ¡s solo. Algo te observa.",
+    "version":  "2.0.1",
+    "cover":  "https://matonu888.github.io/Delti-Launcher-Data/assets/its-not-real/cover.webp",
+    "icon":  "https://matonu888.github.io/Delti-Launcher-Data/assets/its-not-real/icon.png",
+    "url":  "https://matonu888.github.io/Delti-Launcher-Data/instances/its-not-real.json",
+    "loader":  {
+                   "minecraft_version":  "1.21.1",
+                   "loader_type":  "neoforge",
+                   "loader_version":  "21.1.268"
+               },
+    "verify":  false,
+    "ignored":  [
+                    "saves",
+                    "logs",
+                    "screenshots",
+                    "crash-reports",
+                    "options.txt",
+                    "servers.dat",
+                    "fancymenu_data",
+                    "xaero"
+                ],
+    "whitelistActive":  false,
+    "whitelist":  [
+
+                  ],
+    "jvm_args":  [
+
+                 ],
+    "game_args":  [
+
+                  ],
+    "status":  {
+                   "nameServer":  "It\u0027s Not Real",
+                   "ip":  "dpcitsnotreal.seedloaf.gg",
+                   "port":  56504
+               }
+}
 ]
