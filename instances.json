@@ -39,10 +39,8 @@
         "cover": "https://matonu888.github.io/Delti-Launcher-Data/assets/pronto/cover.webp",
         "icon": "https://matonu888.github.io/Delti-Launcher-Data/assets/pronto/icon-v2.webp",
         "locked": false,
-        "whitelistActive": true,
-        "whitelist": [
-            "Matonu544"
-        ],
+        "whitelistActive": false,
+        "whitelist": [],
         "status": {
             "nameServer": "Delta Games 2",
             "ip": "edu-leveraging.tun.ply.gg",
