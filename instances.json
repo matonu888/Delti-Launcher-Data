@@ -34,7 +34,7 @@
     },
     {
         "name": "Delta Games 2",
-        "description": "Evento multijugador de Delta. Próximamente.",
+        "description": "Evento multijugador de Delta. Servidor: edu-leveraging.tun.ply.gg",
         "version": "1.0.0",
         "cover": "https://matonu888.github.io/Delti-Launcher-Data/assets/pronto/cover.webp",
         "icon": "https://matonu888.github.io/Delti-Launcher-Data/assets/pronto/icon-v2.webp",
@@ -43,7 +43,11 @@
         "whitelist": [
             "Matonu544"
         ],
-        "status": null,
+        "status": {
+            "nameServer": "Delta Games 2",
+            "ip": "edu-leveraging.tun.ply.gg",
+            "port": 25565
+        },
         "url": "https://matonu888.github.io/Delti-Launcher-Data/instances/delta-games-2.json",
         "loader": {
             "minecraft_version": "1.20.1",
