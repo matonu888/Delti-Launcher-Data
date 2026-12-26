@@ -1,0 +1,608 @@
+type = fancymenu_layout
+
+layout-meta {
+  identifier = title_screen
+  render_custom_elements_behind_vanilla = true
+  last_edited_time = 1717575299515
+  is_enabled = true
+  randommode = false
+  randomgroup = 1
+  randomonlyfirsttime = false
+  layout_index = 0
+  [loading_requirement_container_meta:c6a0f1a3-4bdc-47fb-a4ac-5f1f985b8b00-1717575166277] = [groups:][instances:]
+}
+
+customization {
+  action = setscale
+  scale = 3.0
+}
+
+customization {
+  action = autoscale
+  basewidth = 1920
+  baseheight = 1080
+}
+
+menu_background {
+  image_path = [source:local]/config/fancymenu/assets/cacapis.fma
+  slide = false
+  repeat_texture = false
+  background_type = image
+}
+
+customization {
+  action = backgroundoptions
+  keepaspectratio = true
+}
+
+scroll_list_customization {
+  preserve_scroll_list_header_footer_aspect_ratio = true
+  render_scroll_list_header_shadow = true
+  render_scroll_list_footer_shadow = true
+  show_scroll_list_header_footer_preview_in_editor = false
+  repeat_scroll_list_header_texture = false
+  repeat_scroll_list_footer_texture = false
+}
+
+element {
+  source = [source:local]/config/fancymenu/assets/bg_menu.png
+  repeat_texture = false
+  nine_slice_texture = false
+  nine_slice_texture_border_x = 5
+  nine_slice_texture_border_y = 5
+  element_type = image
+  instance_identifier = 9dc3aeb1-94f4-404f-8908-d7fe387d2f8e-1717399714608
+  appearance_delay = first_time
+  appearance_delay_seconds = 6.0
+  fade_in = true
+  fade_in_speed = 4.0
+  anchor_point = mid-left
+  x = 87
+  y = -150
+  width = 177
+  height = 340
+  stretch_x = false
+  stretch_y = true
+  stay_on_screen = true
+  element_loading_requirement_container_identifier = 73988e92-3ad1-45f9-b5ec-9c219a8fb731-1717399714608
+  [loading_requirement_container_meta:73988e92-3ad1-45f9-b5ec-9c219a8fb731-1717399714608] = [groups:][instances:]
+}
+
+element {
+  source = [source:local]/config/fancymenu/assets/darkening-logo.png
+  repeat_texture = false
+  nine_slice_texture = false
+  nine_slice_texture_border_x = 5
+  nine_slice_texture_border_y = 5
+  element_type = image
+  instance_identifier = b727f256-e903-414e-a553-75929eaf0dd7-1717396358449
+  appearance_delay = first_time
+  appearance_delay_seconds = 7.0
+  fade_in = true
+  fade_in_speed = 2.0
+  anchor_point = mid-left
+  x = 25
+  y = -103
+  width = 300
+  height = 65
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = true
+  element_loading_requirement_container_identifier = f25612b0-0d6a-45f1-9b21-656390d8da78-1717396358449
+  [loading_requirement_container_meta:f25612b0-0d6a-45f1-9b21-656390d8da78-1717396358449] = [groups:][instances:]
+}
+
+
+
+
+
+element {
+  audio_instance_0 = [source:local]/config/fancymenu/assets/menumusic.ogg
+  play_mode = normal
+  looping = true
+  volume = 0.4
+  sound_source = master
+  element_type = audio_v2
+  instance_identifier = fda0765d-8293-46e9-893e-4dae0c86d67a-1717400042406
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  fade_in = false
+  fade_in_speed = 1.0
+  anchor_point = mid-centered
+  x = 134
+  y = 115
+  width = 37
+  height = 38
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = true
+  element_loading_requirement_container_identifier = fc5cefaa-cf42-4318-9cc7-5dd43b216813-1717400042406
+  [loading_requirement_container_meta:fc5cefaa-cf42-4318-9cc7-5dd43b216813-1717400042406] = [groups:][instances:]
+}
+
+element {
+  is_async = false
+  tick_delay = 0
+  tick_mode = once_per_session
+  ticker_element_executable_block_identifier = ae677446-ba8d-4060-b73e-18c97b423e78-1717574745834
+  [executable_action_instance:28917a2b-1f86-4fb7-b00c-4423233145fa-1717574842288][action_type:set_variable] = soundintro:0
+  [executable_block:ae677446-ba8d-4060-b73e-18c97b423e78-1717574745834][type:generic] = [executables:28917a2b-1f86-4fb7-b00c-4423233145fa-1717574842288;]
+  element_type = fancymenu_customization_item_ticker
+  instance_identifier = 25c9fcdc-d809-4aa5-8883-66b9024e8eb5-1717574745834
+  appearance_delay = first_time
+  appearance_delay_seconds = 1.0
+  fade_in = true
+  fade_in_speed = 1.0
+  anchor_point = mid-centered
+  x = 15
+  y = 123
+  width = 27
+  height = 27
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = true
+  element_loading_requirement_container_identifier = db86e5f5-4fab-4f62-9e48-930b22c6d5ad-1717574745834
+  [loading_requirement_container_meta:db86e5f5-4fab-4f62-9e48-930b22c6d5ad-1717574745834] = [groups:][instances:]
+}
+
+element {
+  is_async = false
+  tick_delay = 0
+  tick_mode = once_per_session
+  ticker_element_executable_block_identifier = ae677446-ba8d-4060-b73e-18c97b423e78-1717574745834
+  [executable_action_instance:28917a2b-1f86-4fb7-b00c-4423233145fa-1717574842288][action_type:set_variable] = soundintro:1
+  [executable_block:ae677446-ba8d-4060-b73e-18c97b423e78-1717574745834][type:generic] = [executables:28917a2b-1f86-4fb7-b00c-4423233145fa-1717574842288;]
+  element_type = fancymenu_customization_item_ticker
+  instance_identifier = e9041cbc-8874-4a4b-be3e-ef2f9c31aed3-1717574947587
+  appearance_delay = first_time
+  appearance_delay_seconds = 5.0
+  fade_in = true
+  fade_in_speed = 1.0
+  anchor_point = mid-centered
+  x = 45
+  y = 123
+  width = 27
+  height = 27
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = true
+  element_loading_requirement_container_identifier = db86e5f5-4fab-4f62-9e48-930b22c6d5ad-1717574745834
+  [loading_requirement_container_meta:db86e5f5-4fab-4f62-9e48-930b22c6d5ad-1717574745834] = [groups:][instances:]
+}
+
+element {
+  audio_instance_0 = [source:local]/config/fancymenu/assets/audio-intro.ogg
+  play_mode = normal
+  looping = false
+  volume = 0.7
+  sound_source = master
+  element_type = audio_v2
+  instance_identifier = 57604c8f-360e-4740-ace4-36e29532206b-1717574991788
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  fade_in = false
+  fade_in_speed = 1.0
+  anchor_point = mid-centered
+  x = 94
+  y = 115
+  width = 37
+  height = 38
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = true
+  element_loading_requirement_container_identifier = fc5cefaa-cf42-4318-9cc7-5dd43b216813-1717400042406
+  [loading_requirement_container_meta:fc5cefaa-cf42-4318-9cc7-5dd43b216813-1717400042406] = [groups:][instances:b7502517-52b0-431f-ad16-ad35e12aab81-1717575023102;]
+  [loading_requirement:fancymenu_visibility_requirement_is_variable_value][requirement_mode:if][req_id:b7502517-52b0-431f-ad16-ad35e12aab81-1717575023102] = soundintro:0
+}
+
+vanilla_button {
+  button_element_executable_block_identifier = e5c83e70-48c3-4f77-9af1-b5730b08a01a-1717389511609
+  [executable_block:e5c83e70-48c3-4f77-9af1-b5730b08a01a-1717389511609][type:generic] = [executables:]
+  restartbackgroundanimations = true
+  loopbackgroundanimations = true
+  nine_slice_custom_background = false
+  nine_slice_border_x = 5
+  nine_slice_border_y = 5
+  navigatable = true
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_copyright_button
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  fade_in = false
+  fade_in_speed = 1.0
+  anchor_point = vanilla
+  x = 486
+  y = 350
+  width = 196
+  height = 10
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = true
+  element_loading_requirement_container_identifier = 967512d9-725a-4044-83b3-3148f324656a-1717389511609
+  [loading_requirement_container_meta:967512d9-725a-4044-83b3-3148f324656a-1717389511609] = [groups:][instances:]
+  is_hidden = false
+  automated_button_clicks = 0
+  nine_slice_slider_handle = false
+  nine_slice_slider_handle_border_x = 5
+  nine_slice_slider_handle_border_y = 5
+}
+
+vanilla_button {
+  button_element_executable_block_identifier = ed526882-0b99-47c2-a5b2-2f8d49908639-1717389511609
+  [executable_block:ed526882-0b99-47c2-a5b2-2f8d49908639-1717389511609][type:generic] = [executables:]
+  restartbackgroundanimations = true
+  loopbackgroundanimations = true
+  nine_slice_custom_background = false
+  nine_slice_border_x = 5
+  nine_slice_border_y = 5
+  hoversound = [source:local]/config/fancymenu/assets/button_hover.wav
+  navigatable = true
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_quit_button
+  appearance_delay = first_time
+  appearance_delay_seconds = 9.0
+  fade_in = true
+  fade_in_speed = 1.0
+  anchor_point = mid-left
+  x = 114
+  y = 43
+  width = 123
+  height = 20
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = true
+  element_loading_requirement_container_identifier = ebbc9634-f516-4e23-98fb-5cf1dd8137a5-1717389511609
+  [loading_requirement_container_meta:ebbc9634-f516-4e23-98fb-5cf1dd8137a5-1717389511609] = [groups:][instances:]
+  is_hidden = false
+  automated_button_clicks = 0
+  nine_slice_slider_handle = false
+  nine_slice_slider_handle_border_x = 5
+  nine_slice_slider_handle_border_y = 5
+}
+
+vanilla_button {
+  button_element_executable_block_identifier = 38520e49-c82b-4eff-a4aa-f2fbb0765e59-1717389511609
+  [executable_block:38520e49-c82b-4eff-a4aa-f2fbb0765e59-1717389511609][type:generic] = [executables:]
+  restartbackgroundanimations = true
+  loopbackgroundanimations = true
+  nine_slice_custom_background = false
+  nine_slice_border_x = 5
+  nine_slice_border_y = 5
+  navigatable = true
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_multiplayer_button
+  appearance_delay = first_time
+  appearance_delay_seconds = 8.0
+  fade_in = true
+  fade_in_speed = 1.0
+  anchor_point = mid-left
+  x = 114
+  y = -4
+  width = 123
+  height = 20
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = true
+  element_loading_requirement_container_identifier = c7d1438e-dffd-4492-916f-c7b107742db4-1717389511609
+  [loading_requirement_container_meta:c7d1438e-dffd-4492-916f-c7b107742db4-1717389511609] = [groups:][instances:]
+  is_hidden = false
+  automated_button_clicks = 0
+  nine_slice_slider_handle = false
+  nine_slice_slider_handle_border_x = 5
+  nine_slice_slider_handle_border_y = 5
+}
+
+vanilla_button {
+  button_element_executable_block_identifier = fb3f50e1-f841-4075-ae75-2d9869b8e029-1717389511609
+  [executable_block:fb3f50e1-f841-4075-ae75-2d9869b8e029-1717389511609][type:generic] = [executables:]
+  restartbackgroundanimations = true
+  loopbackgroundanimations = true
+  nine_slice_custom_background = false
+  nine_slice_border_x = 5
+  nine_slice_border_y = 5
+  hoversound = [source:local]/config/fancymenu/assets/button_hover.wav
+  navigatable = true
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_options_button
+  appearance_delay = first_time
+  appearance_delay_seconds = 8.5
+  fade_in = true
+  fade_in_speed = 1.0
+  anchor_point = mid-left
+  x = 114
+  y = 20
+  width = 101
+  height = 20
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = true
+  element_loading_requirement_container_identifier = 774af057-649a-417e-91fa-b7041adda0e1-1717389511609
+  [loading_requirement_container_meta:774af057-649a-417e-91fa-b7041adda0e1-1717389511609] = [groups:][instances:]
+  is_hidden = false
+  automated_button_clicks = 0
+  nine_slice_slider_handle = false
+  nine_slice_slider_handle_border_x = 5
+  nine_slice_slider_handle_border_y = 5
+}
+
+vanilla_button {
+  button_element_executable_block_identifier = a7a2b3ff-6836-42ce-be90-e2fa78370ddf-1717389511609
+  [executable_block:a7a2b3ff-6836-42ce-be90-e2fa78370ddf-1717389511609][type:generic] = [executables:]
+  restartbackgroundanimations = true
+  loopbackgroundanimations = true
+  nine_slice_custom_background = false
+  nine_slice_border_x = 5
+  nine_slice_border_y = 5
+  navigatable = true
+  element_type = vanilla_button
+  instance_identifier = forge_titlescreen_mods_button
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  fade_in = false
+  fade_in_speed = 1.0
+  anchor_point = mid-left
+  x = 102
+  y = 25
+  width = 98
+  height = 20
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = true
+  element_loading_requirement_container_identifier = a0f97d9e-b5b8-4c95-a0d7-16fdde270ce8-1717389511609
+  [loading_requirement_container_meta:a0f97d9e-b5b8-4c95-a0d7-16fdde270ce8-1717389511609] = [groups:][instances:]
+  is_hidden = true
+  automated_button_clicks = 0
+  nine_slice_slider_handle = false
+  nine_slice_slider_handle_border_x = 5
+  nine_slice_slider_handle_border_y = 5
+}
+
+vanilla_button {
+  button_element_executable_block_identifier = 226aae66-adfa-4cb7-b39f-523d10614a3a-1717389511609
+  [executable_block:226aae66-adfa-4cb7-b39f-523d10614a3a-1717389511609][type:generic] = [executables:]
+  restartbackgroundanimations = true
+  loopbackgroundanimations = true
+  nine_slice_custom_background = false
+  nine_slice_border_x = 5
+  nine_slice_border_y = 5
+  navigatable = true
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_singleplayer_button
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  fade_in = false
+  fade_in_speed = 1.0
+  anchor_point = vanilla
+  x = 242
+  y = 138
+  width = 200
+  height = 20
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = true
+  element_loading_requirement_container_identifier = 0aef67ce-f3c9-4d29-a975-b595427dd4cc-1717389511609
+  [loading_requirement_container_meta:0aef67ce-f3c9-4d29-a975-b595427dd4cc-1717389511609] = [groups:][instances:]
+  is_hidden = true
+  automated_button_clicks = 0
+  nine_slice_slider_handle = false
+  nine_slice_slider_handle_border_x = 5
+  nine_slice_slider_handle_border_y = 5
+}
+
+vanilla_button {
+  button_element_executable_block_identifier = e9f17532-3f97-444b-969d-c278eebf60e0-1717389511609
+  [executable_block:e9f17532-3f97-444b-969d-c278eebf60e0-1717389511609][type:generic] = [executables:]
+  restartbackgroundanimations = true
+  loopbackgroundanimations = true
+  nine_slice_custom_background = false
+  nine_slice_border_x = 5
+  nine_slice_border_y = 5
+  hoversound = [source:local]/config/fancymenu/assets/button_hover.wav
+  navigatable = true
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_language_button
+  appearance_delay = first_time
+  appearance_delay_seconds = 8.5
+  fade_in = true
+  fade_in_speed = 1.0
+  anchor_point = mid-left
+  x = 217
+  y = 20
+  width = 20
+  height = 20
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = true
+  element_loading_requirement_container_identifier = d40c0fd1-2b19-4e90-b20e-5571170f635c-1717389511609
+  [loading_requirement_container_meta:d40c0fd1-2b19-4e90-b20e-5571170f635c-1717389511609] = [groups:][instances:]
+  is_hidden = false
+  automated_button_clicks = 0
+  nine_slice_slider_handle = false
+  nine_slice_slider_handle_border_x = 5
+  nine_slice_slider_handle_border_y = 5
+}
+
+vanilla_button {
+  button_element_executable_block_identifier = 1f68cc90-3ca2-4389-b56e-555189431c53-1717389511609
+  [executable_block:1f68cc90-3ca2-4389-b56e-555189431c53-1717389511609][type:generic] = [executables:]
+  restartbackgroundanimations = true
+  loopbackgroundanimations = true
+  nine_slice_custom_background = false
+  nine_slice_border_x = 5
+  nine_slice_border_y = 5
+  navigatable = true
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_realms_button
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  fade_in = false
+  fade_in_speed = 1.0
+  anchor_point = vanilla
+  x = 344
+  y = 186
+  width = 98
+  height = 20
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = true
+  element_loading_requirement_container_identifier = 652859b5-8ea1-477b-8738-aaba786feb48-1717389511609
+  [loading_requirement_container_meta:652859b5-8ea1-477b-8738-aaba786feb48-1717389511609] = [groups:][instances:]
+  is_hidden = true
+  automated_button_clicks = 0
+  nine_slice_slider_handle = false
+  nine_slice_slider_handle_border_x = 5
+  nine_slice_slider_handle_border_y = 5
+}
+
+vanilla_button {
+  button_element_executable_block_identifier = 3059be28-c333-430c-9f7e-4644cafc001c-1717389511609
+  [executable_block:3059be28-c333-430c-9f7e-4644cafc001c-1717389511609][type:generic] = [executables:]
+  restartbackgroundanimations = true
+  loopbackgroundanimations = true
+  nine_slice_custom_background = false
+  nine_slice_border_x = 5
+  nine_slice_border_y = 5
+  navigatable = true
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_accessibility_button
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  fade_in = false
+  fade_in_speed = 1.0
+  anchor_point = mid-left
+  x = 89
+  y = 26
+  width = 20
+  height = 20
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = true
+  element_loading_requirement_container_identifier = d542cb26-8b73-4f26-b861-d096b171e4a4-1717389511609
+  [loading_requirement_container_meta:d542cb26-8b73-4f26-b861-d096b171e4a4-1717389511609] = [groups:][instances:]
+  is_hidden = true
+  automated_button_clicks = 0
+  nine_slice_slider_handle = false
+  nine_slice_slider_handle_border_x = 5
+  nine_slice_slider_handle_border_y = 5
+}
+
+deep_element {
+  element_type = title_screen_logo
+  instance_identifier = deep:title_screen_logo
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  fade_in = false
+  fade_in_speed = 1.0
+  anchor_point = vanilla
+  x = 343
+  y = 30
+  width = 274
+  height = 52
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = true
+  element_loading_requirement_container_identifier = 8dd92b3f-a94d-4ff2-b9fb-7daa61f0e0bf-1717389511609
+  [loading_requirement_container_meta:8dd92b3f-a94d-4ff2-b9fb-7daa61f0e0bf-1717389511609] = [groups:][instances:]
+  is_hidden = true
+}
+
+deep_element {
+  element_type = title_screen_branding
+  instance_identifier = deep:title_screen_branding
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  fade_in = false
+  fade_in_speed = 1.0
+  anchor_point = vanilla
+  x = 2
+  y = 464
+  width = 108
+  height = 39
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = true
+  element_loading_requirement_container_identifier = 7d49ea7c-5e2d-4b3f-afc1-ac3ba0b176ca-1717389511609
+  [loading_requirement_container_meta:7d49ea7c-5e2d-4b3f-afc1-ac3ba0b176ca-1717389511609] = [groups:][instances:]
+  is_hidden = true
+}
+
+deep_element {
+  element_type = title_screen_splash
+  instance_identifier = deep:title_screen_splash
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  fade_in = false
+  fade_in_speed = 1.0
+  anchor_point = vanilla
+  x = 0
+  y = 0
+  width = 100
+  height = 30
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = true
+  element_loading_requirement_container_identifier = df7ca429-6f71-4338-a1a2-cd88bb82e3ae-1717389511609
+  [loading_requirement_container_meta:df7ca429-6f71-4338-a1a2-cd88bb82e3ae-1717389511609] = [groups:][instances:]
+  is_hidden = true
+}
+
+deep_element {
+  element_type = title_screen_realms_notification
+  instance_identifier = deep:title_screen_realms_notification
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  fade_in = false
+  fade_in_speed = 1.0
+  anchor_point = vanilla
+  x = 562
+  y = 226
+  width = 46
+  height = 13
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = true
+  element_loading_requirement_container_identifier = 516bbdc1-007f-4ed5-b783-b84f87c890e5-1717389511609
+  [loading_requirement_container_meta:516bbdc1-007f-4ed5-b783-b84f87c890e5-1717389511609] = [groups:][instances:]
+  is_hidden = true
+}
+
+deep_element {
+  element_type = title_screen_forge_copyright
+  instance_identifier = deep:title_screen_forge_copyright
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  fade_in = false
+  fade_in_speed = 1.0
+  anchor_point = vanilla
+  x = 731
+  y = 485
+  width = 228
+  height = 9
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = true
+  element_loading_requirement_container_identifier = 0f8bb4ed-65d0-4aad-a991-109f34fb3759-1717389511609
+  [loading_requirement_container_meta:0f8bb4ed-65d0-4aad-a991-109f34fb3759-1717389511609] = [groups:][instances:]
+  is_hidden = true
+}
+
+deep_element {
+  element_type = title_screen_forge_top
+  instance_identifier = deep:title_screen_forge_top
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  fade_in = false
+  fade_in_speed = 1.0
+  anchor_point = vanilla
+  x = 346
+  y = 4
+  width = 268
+  height = 19
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = true
+  element_loading_requirement_container_identifier = e23d593b-b1c3-498c-bf04-243788243207-1717389511609
+  [loading_requirement_container_meta:e23d593b-b1c3-498c-bf04-243788243207-1717389511609] = [groups:][instances:]
+  is_hidden = true
+}
+
