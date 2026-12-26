@@ -66,7 +66,7 @@
     {
         "name": "Darkening Z - Rise of the Death",
         "description": "",
-        "version": "1.0.1",
+        "version": "1.0.2",
         "cover": "https://matonu888.github.io/Delti-Launcher-Data/assets/darkening-2/cover.webp",
         "icon": "https://matonu888.github.io/Delti-Launcher-Data/assets/darkening-2/icon.png",
         "url": "https://matonu888.github.io/Delti-Launcher-Data/instances/darkening-2.json",
@@ -91,6 +91,10 @@
         ],
         "jvm_args": [],
         "game_args": [],
-        "status": null
+        "status": {
+            "nameServer": "Darkening Z",
+            "ip": "edu-suitability.tun.ply.gg",
+            "port": 53817
+        }
     }
 ]

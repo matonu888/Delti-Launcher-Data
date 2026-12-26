@@ -260,6 +260,38 @@ vanilla_button {
   nine_slice_slider_handle_border_y = 5
 }
 
+element {
+  button_element_executable_block_identifier = bcf34d92-049e-40fa-9e20-08ada8805e79-1717396735073
+  [executable_action_instance:2a027e94-4abd-47b5-878f-acfe62616bc6-1717398204183][action_type:joinserver] = edu-suitability.tun.ply.gg
+  [executable_block:bcf34d92-049e-40fa-9e20-08ada8805e79-1717396735073][type:generic] = [executables:2a027e94-4abd-47b5-878f-acfe62616bc6-1717398204183;]
+  restartbackgroundanimations = true
+  loopbackgroundanimations = true
+  nine_slice_custom_background = false
+  nine_slice_border_x = 5
+  nine_slice_border_y = 5
+  hoversound = [source:local]/config/fancymenu/assets/button_hover.wav
+  hoverlabel = &6Multiplayer
+  clicksound = [source:local]/config/fancymenu/assets/lowboom-ini.wav
+  label = Multiplayer
+  navigatable = true
+  element_type = custom_button
+  instance_identifier = ef0b7bae-f7df-4793-97cc-5f93736f3487-1717396735073
+  appearance_delay = first_time
+  appearance_delay_seconds = 8.0
+  fade_in = true
+  fade_in_speed = 1.0
+  anchor_point = mid-left
+  x = 114
+  y = -4
+  width = 123
+  height = 20
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = true
+  element_loading_requirement_container_identifier = 19fcd9e7-c151-40ff-841e-9b05efb83a00-1717396735073
+  [loading_requirement_container_meta:19fcd9e7-c151-40ff-841e-9b05efb83a00-1717396735073] = [groups:][instances:]
+}
+
 vanilla_button {
   button_element_executable_block_identifier = 38520e49-c82b-4eff-a4aa-f2fbb0765e59-1717389511609
   [executable_block:38520e49-c82b-4eff-a4aa-f2fbb0765e59-1717389511609][type:generic] = [executables:]
@@ -285,7 +317,7 @@ vanilla_button {
   stay_on_screen = true
   element_loading_requirement_container_identifier = c7d1438e-dffd-4492-916f-c7b107742db4-1717389511609
   [loading_requirement_container_meta:c7d1438e-dffd-4492-916f-c7b107742db4-1717389511609] = [groups:][instances:]
-  is_hidden = false
+  is_hidden = true
   automated_button_clicks = 0
   nine_slice_slider_handle = false
   nine_slice_slider_handle_border_x = 5
