@@ -1,44 +1,11 @@
 [
     {
-        "name": "One Block Horror",
-        "description": "",
-        "version": "1.0.0",
-        "cover": "https://matonu888.github.io/Delti-Launcher-Data/assets/one-block-horror/cover.webp",
-        "icon": "https://matonu888.github.io/Delti-Launcher-Data/assets/one-block-horror/icon.webp",
-        "url": "https://matonu888.github.io/Delti-Launcher-Data/instances/one-block-horror.json",
-        "loader": {
-            "minecraft_version": "1.19.2",
-            "loader_type": "forge",
-            "loader_version": "1.19.2-43.5.0"
-        },
-        "verify": false,
-        "ignored": [
-            "saves",
-            "logs",
-            "screenshots",
-            "crash-reports",
-            "options.txt",
-            "servers.dat",
-            "fancymenu_data",
-            "xaero"
-        ],
-        "whitelistActive": false,
-        "whitelist": [],
-        "jvm_args": [],
-        "game_args": [],
-        "status": {
-            "nameServer": "One Block Horror",
-            "ip": "edu-suitability.tun.ply.gg",
-            "port": 25566
-        }
-    },
-    {
         "name": "Delta Games 2",
         "description": "",
         "version": "1.0.0",
         "cover": "https://matonu888.github.io/Delti-Launcher-Data/assets/pronto/cover.webp",
         "icon": "https://matonu888.github.io/Delti-Launcher-Data/assets/pronto/icon-v2.webp",
-        "locked": false,
+        "locked": true,
         "whitelistActive": false,
         "whitelist": [],
         "status": {
