@@ -211,9 +211,9 @@
   },
   {
     "path": "mods/sodium-fabric-0.9.4+mc26.1.2.jar",
-    "url": "https://cdn.modrinth.com/data/AANobbMI/versions/PpYtWuMk/sodium-fabric-0.9.4%2Bmc26.1.2.jar",
-    "size": 1965584,
-    "hash": "183ac335f5440958dbab52e1ffa7530abd846a66"
+    "url": "https://cdn.modrinth.com/data/AANobbMI/versions/tZQ3jqnf/sodium-fabric-0.9.2%2Bmc26.1.2.jar",
+    "size": 1940135,
+    "hash": "d107b02081262e243e80559192a2de86007155d6"
   },
   {
     "path": "mods/Chunky-Fabric-1.5.116.jar",
@@ -292,5 +292,17 @@
     "url": "https://cdn.modrinth.com/data/mAbDCyw6/versions/V7nEYsYq/%5BAF%5DAnimatedFrames-1.8-fabric-26.1.2.jar",
     "size": 427872,
     "hash": "0ec76389aaaa0e05747e1e18bf56da00473ba35c"
+  },
+  {
+    "path": "mods/iris-fabric-1.11.4+mc26.1.2.jar",
+    "url": "https://cdn.modrinth.com/data/YL57xq9U/versions/sZbVsl2Q/iris-fabric-1.11.4%2Bmc26.1.2.jar",
+    "size": 2792203,
+    "hash": "6a345caf8850e38dccd076f984cf02d6ec39ed83"
+  },
+  {
+    "path": "mods/FallingTree-26.1.2-25.jar",
+    "url": "https://cdn.modrinth.com/data/Fb4jn8m6/versions/87iHk1lF/FallingTree-26.1.2-25.jar",
+    "size": 493178,
+    "hash": "6f5987a6bc806e6910b1da6d7a7f9b8bdfb4aa23"
   }
 ]
