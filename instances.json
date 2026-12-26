@@ -85,10 +85,8 @@
             "options.txt",
             "servers.dat"
         ],
-        "whitelistActive": true,
-        "whitelist": [
-            "Matonu544"
-        ],
+        "whitelistActive": false,
+        "whitelist": [],
         "jvm_args": [],
         "game_args": [],
         "status": {
