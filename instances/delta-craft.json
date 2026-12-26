@@ -286,5 +286,11 @@
     "url": "https://cdn.modrinth.com/data/LOpKHB2A/versions/oCv3D6bm/waystones-fabric-26.1.2-26.1.2.19.jar",
     "size": 1253927,
     "hash": "5517b6347ce8da8bc34599caef9100295f252438"
+  },
+  {
+    "path": "mods/[AF]AnimatedFrames-1.8-fabric-26.1.2.jar",
+    "url": "https://cdn.modrinth.com/data/mAbDCyw6/versions/V7nEYsYq/%5BAF%5DAnimatedFrames-1.8-fabric-26.1.2.jar",
+    "size": 427872,
+    "hash": "0ec76389aaaa0e05747e1e18bf56da00473ba35c"
   }
 ]
