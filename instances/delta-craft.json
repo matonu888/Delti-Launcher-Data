@@ -1,0 +1,290 @@
+[
+  {
+    "path": "mods/camerapture-1.10.14+mc26.1.2.jar",
+    "url": "https://cdn.modrinth.com/data/9dzLWnmZ/versions/ctCRkXmr/camerapture-1.10.14%2Bmc26.1.2.jar",
+    "size": 2434754,
+    "hash": "89202bd85f9f5dbe0dd2a44426e32cd28a571c3f"
+  },
+  {
+    "path": "mods/carryon-fabric-26.1.2-2.10.0.jar",
+    "url": "https://cdn.modrinth.com/data/joEfVgkn/versions/ISFd6ie5/carryon-fabric-26.1.2-2.10.0.jar",
+    "size": 376250,
+    "hash": "ae5a2b0f3f3898145cfec3f970938ab2457f9113"
+  },
+  {
+    "path": "mods/immersive_paintings-fabric-26.1.2-0.8.3.jar",
+    "url": "https://cdn.modrinth.com/data/6txNkua3/versions/malIOh9w/immersive_paintings-fabric-26.1.2-0.8.3.jar",
+    "size": 5593761,
+    "hash": "ff0b4dc248eb0c1a7a7a86acc91b957d23dddb4e"
+  },
+  {
+    "path": "mods/masquerade-1.0.0+mc26.2.jar",
+    "url": "https://cdn.modrinth.com/data/l1MK4beX/versions/Zx6V7WEp/masquerade-1.0.0%2Bmc26.2.jar",
+    "size": 105632,
+    "hash": "e10f2c089264651f22fc976800f71560d4df61aa"
+  },
+  {
+    "path": "mods/Morphica.jar",
+    "url": "https://cdn.modrinth.com/data/CyI45Vsm/versions/s4xRWeIg/Morphica.jar",
+    "size": 217260,
+    "hash": "0b4a58a77be931d3c4ec3f0d061c078b26cbebc3"
+  },
+  {
+    "path": "mods/playeremotes-fabric-2.0.3+26.1.2.jar",
+    "url": "https://cdn.modrinth.com/data/TfUCUpDy/versions/SSYTTnZz/playeremotes-fabric-2.0.3%2B26.1.2.jar",
+    "size": 485146,
+    "hash": "c64b9f4ea7d45042876427cce4d307e16e51749b"
+  },
+  {
+    "path": "mods/secret-blocks-fabric-26.1.2-2.2.0.jar",
+    "url": "https://cdn.modrinth.com/data/wChSsP4D/versions/pWO1N2hz/secret-blocks-fabric-26.1.2-2.2.0.jar",
+    "size": 409344,
+    "hash": "67d718365e9350a5ed7081ce1447afed02c3c6ec"
+  },
+  {
+    "path": "mods/[26.1.2] SecurityCraft-fabric-V0.7.3.jar",
+    "url": "https://cdn.modrinth.com/data/KC5M5yQh/versions/etyRn5bc/%5B26.1.2%5D%20SecurityCraft-fabric-V0.7.3.jar",
+    "size": 4059194,
+    "hash": "f423f63930434c452829e8bae38e754083467621"
+  },
+  {
+    "path": "mods/voicechat-fabric-2.6.22+26.1.2.jar",
+    "url": "https://cdn.modrinth.com/data/9eGKb6K1/versions/Z8DASI8B/voicechat-fabric-2.6.22%2B26.1.2.jar",
+    "size": 5526001,
+    "hash": "6fc0c5a5e302828306019df148bdf157ea2007b4"
+  },
+  {
+    "path": "mods/FarmersDelight-26.1-3.6.32+refabricated.jar",
+    "url": "https://cdn.modrinth.com/data/7vxePowz/versions/tGoJaRd5/FarmersDelight-26.1-3.6.32%2Brefabricated.jar",
+    "size": 3358186,
+    "hash": "19c999f7f1ba8b9a980787235c84521d3a39f6da"
+  },
+  {
+    "path": "mods/mcw-bridges-3.1.2-mc26.1fabric.jar",
+    "url": "https://cdn.modrinth.com/data/GURcjz8O/versions/QLLyZd4W/mcw-bridges-3.1.2-mc26.1fabric.jar",
+    "size": 719848,
+    "hash": "b86f331cab0a8bf03b2a4cd0e504100b85028390"
+  },
+  {
+    "path": "mods/mcw-doors-1.1.5-mc26.1fabric.jar",
+    "url": "https://cdn.modrinth.com/data/kNxa8z3e/versions/RG8zptcU/mcw-doors-1.1.5-mc26.1fabric.jar",
+    "size": 1448384,
+    "hash": "a6a9a578b4753ae52d096c604bb1dfbe8764f543"
+  },
+  {
+    "path": "mods/mcw-furniture-3.4.2-mc26.1fabric.jar",
+    "url": "https://cdn.modrinth.com/data/dtWC90iB/versions/RZnGeGr0/mcw-furniture-3.4.2-mc26.1fabric.jar",
+    "size": 2386998,
+    "hash": "576588f74667d00eb5735079967ed02894717cd6"
+  },
+  {
+    "path": "mods/mcw-roofs-2.3.2-mc26.1fabric.jar",
+    "url": "https://cdn.modrinth.com/data/B8jaH3P1/versions/nOoMKDXX/mcw-roofs-2.3.2-mc26.1fabric.jar",
+    "size": 1925079,
+    "hash": "5f4e51f3a2deb285eb723ea658ccd93df8268e38"
+  },
+  {
+    "path": "mods/mcw-trapdoors-1.1.5-mc26.1fabric.jar",
+    "url": "https://cdn.modrinth.com/data/n2fvCDlM/versions/OjCybdsq/mcw-trapdoors-1.1.5-mc26.1fabric.jar",
+    "size": 641239,
+    "hash": "4a66e01361910eb6116653f7eeaf63070463f819"
+  },
+  {
+    "path": "mods/architectury-fabric-20.2.21.jar",
+    "url": "https://cdn.modrinth.com/data/lhGA9TYQ/versions/RSbNgLMV/architectury-fabric-20.2.21.jar",
+    "size": 653565,
+    "hash": "19896b6abfe6e94e0308f02c9f398a5456fa2c60"
+  },
+  {
+    "path": "mods/balm-fabric-26.1.2-26.1.2.16.jar",
+    "url": "https://cdn.modrinth.com/data/MBAkmtvl/versions/sJqLDx6z/balm-fabric-26.1.2-26.1.2.16.jar",
+    "size": 1094139,
+    "hash": "a927a1cad27bdf39753fb1f470235800d0fba393"
+  },
+  {
+    "path": "mods/cloth-config-26.1.170.jar",
+    "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/otcy0WYn/cloth-config-26.1.170.jar",
+    "size": 1136217,
+    "hash": "f04f0a97211de24f9a56ab75398d6f17263d2fa9"
+  },
+  {
+    "path": "mods/fabric-language-kotlin-1.14.4+kotlin.2.5.0.jar",
+    "url": "https://cdn.modrinth.com/data/Ha28R6CL/versions/5gm6MHc3/fabric-language-kotlin-1.14.4%2Bkotlin.2.5.0.jar",
+    "size": 8344584,
+    "hash": "0f6486d270a42d8004139b593fee2367756a3b2b"
+  },
+  {
+    "path": "mods/ForgeConfigAPIPort-v26.1.5-mc26.1.x-Fabric.jar",
+    "url": "https://cdn.modrinth.com/data/ohNO6lps/versions/jUe0ucoE/ForgeConfigAPIPort-v26.1.5-mc26.1.x-Fabric.jar",
+    "size": 609711,
+    "hash": "82e4deaa210b75d3b51a268769ad24cc85796235"
+  },
+  {
+    "path": "mods/fzzy_config-0.7.7+26.1.jar",
+    "url": "https://cdn.modrinth.com/data/hYykXjDp/versions/Ugxie86a/fzzy_config-0.7.7%2B26.1.jar",
+    "size": 2395002,
+    "hash": "876dd6396cb7da6c544ddac58ecce9cdaf7d555e"
+  },
+  {
+    "path": "mods/polymer-bundled-0.16.5+26.1.2.jar",
+    "url": "https://cdn.modrinth.com/data/xGdtZczs/versions/tqJUyql2/polymer-bundled-0.16.5%2B26.1.2.jar",
+    "size": 1384042,
+    "hash": "d8635f1f7a02bb7f3feadc4a85aa28d41f358678"
+  },
+  {
+    "path": "mods/shogi-fabric-26.1.2-26.1.2.12.jar",
+    "url": "https://cdn.modrinth.com/data/bi4iCmsw/versions/u9XumgCL/shogi-fabric-26.1.2-26.1.2.12.jar",
+    "size": 425712,
+    "hash": "1d9de1e995ffb4931dbcdbb30fe7ef1eb44d9b27"
+  },
+  {
+    "path": "mods/placeholder-api-3.0.0+26.1.jar",
+    "url": "https://cdn.modrinth.com/data/eXts2L7r/versions/b3IPAHgB/placeholder-api-3.0.0%2B26.1.jar",
+    "size": 254376,
+    "hash": "c1ce548549ec4517b9393985cefc65389e6f36d8"
+  },
+  {
+    "path": "mods/dungeons-and-taverns-5.2.0.jar",
+    "url": "https://cdn.modrinth.com/data/tpehi7ww/versions/Su1qplQ7/dungeons-and-taverns-5.2.0.jar",
+    "size": 39392794,
+    "hash": "b901b257006c93b839b3ed0893e45f6bdb6f7abd"
+  },
+  {
+    "path": "mods/lootr-fabric-26.1.2-1.23.38.123.jar",
+    "url": "https://cdn.modrinth.com/data/EltpO5cN/versions/RjolbdhC/lootr-fabric-26.1.2-1.23.38.123.jar",
+    "size": 1571034,
+    "hash": "ce5d8b6de1fcb69370d485f3788c8e27e9ec1ca7"
+  },
+  {
+    "path": "mods/xaeroworldmap-fabric-26.1.2-1.47.2.jar",
+    "url": "https://cdn.modrinth.com/data/NcUtCpym/versions/ZpUBkoFm/xaeroworldmap-fabric-26.1.2-1.47.2.jar",
+    "size": 1478852,
+    "hash": "876d5554fa6771211a4809a972b62fd13d698672"
+  },
+  {
+    "path": "mods/appleskin-fabric-mc26.1.2-3.0.10.jar",
+    "url": "https://cdn.modrinth.com/data/EsAfCjCV/versions/zLlqqiTA/appleskin-fabric-mc26.1.2-3.0.10.jar",
+    "size": 181584,
+    "hash": "8100276373646b6740bf20be59e9d8ed7ba24579"
+  },
+  {
+    "path": "mods/dynamic-fps-3.11.7+minecraft-26.1.0-fabric.jar",
+    "url": "https://cdn.modrinth.com/data/LQ3K71Q1/versions/HV67Kt1R/dynamic-fps-3.11.7%2Bminecraft-26.1.0-fabric.jar",
+    "size": 187418,
+    "hash": "2ed66a7f5cf81c8f4b17a551a1f7371ef99a45f7"
+  },
+  {
+    "path": "mods/entityculling-fabric-1.12.3-mc26.1.jar",
+    "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/kqX6zOWX/entityculling-fabric-1.12.3-mc26.1.jar",
+    "size": 1523496,
+    "hash": "2d1544308195670de5cca3287581f819f8d2ae93"
+  },
+  {
+    "path": "mods/ImmediatelyFast-Fabric-1.15.4+26.1.jar",
+    "url": "https://cdn.modrinth.com/data/5ZwdcRci/versions/5zROBArX/ImmediatelyFast-Fabric-1.15.4%2B26.1.jar",
+    "size": 316342,
+    "hash": "87bbbd24853f863bcb08cf0424daeb3485797430"
+  },
+  {
+    "path": "mods/Jade-mc26.1-Fabric-26.1.11.jar",
+    "url": "https://cdn.modrinth.com/data/nvQzSEkH/versions/Yo9xOce3/Jade-mc26.1-Fabric-26.1.11.jar",
+    "size": 1051604,
+    "hash": "ae38fbe477a65215e48551617beda9839a5c06c6"
+  },
+  {
+    "path": "mods/modmenu-18.0.2.jar",
+    "url": "https://cdn.modrinth.com/data/mOgUt4GM/versions/ZJ6YTrMY/modmenu-18.0.2.jar",
+    "size": 859999,
+    "hash": "8fa5f0c6e844f44bfd836197b680ee6ea0006bcd"
+  },
+  {
+    "path": "mods/MouseTweaks-fabric-mc26.1-2.31.jar",
+    "url": "https://cdn.modrinth.com/data/aC3cM3Vq/versions/EBIKCzuP/MouseTweaks-fabric-mc26.1-2.31.jar",
+    "size": 75833,
+    "hash": "d81b34b76b8885f637e1a253810a78bee772a346"
+  },
+  {
+    "path": "mods/RoughlyEnoughItems-26.1.819.jar",
+    "url": "https://cdn.modrinth.com/data/nfn13YXA/versions/EAlqUmgQ/RoughlyEnoughItems-26.1.819.jar",
+    "size": 2406734,
+    "hash": "ef3de380a27f5d2de145f94de95cccf9e47f1cb8"
+  },
+  {
+    "path": "mods/sodium-fabric-0.9.4+mc26.1.2.jar",
+    "url": "https://cdn.modrinth.com/data/AANobbMI/versions/PpYtWuMk/sodium-fabric-0.9.4%2Bmc26.1.2.jar",
+    "size": 1965584,
+    "hash": "183ac335f5440958dbab52e1ffa7530abd846a66"
+  },
+  {
+    "path": "mods/Chunky-Fabric-1.5.116.jar",
+    "url": "https://cdn.modrinth.com/data/fALzjamp/versions/4TTPJJVn/Chunky-Fabric-1.5.116.jar",
+    "size": 450648,
+    "hash": "01d379fb671fbb58c74f9e622716b6e39a534cfe"
+  },
+  {
+    "path": "mods/Clumps-fabric-26.1.2-26.1.2.1.jar",
+    "url": "https://cdn.modrinth.com/data/Wnxd13zP/versions/RXNrUIjA/Clumps-fabric-26.1.2-26.1.2.1.jar",
+    "size": 19956,
+    "hash": "c1e9539fdadb3cba1c4b665a141e39a65e6ef674"
+  },
+  {
+    "path": "mods/fabric-api-0.155.5+26.1.2.jar",
+    "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/eWibLX0f/fabric-api-0.155.5%2B26.1.2.jar",
+    "size": 2521361,
+    "hash": "c4ff5bd0bd135074b5618cb3845f0f3c6e94bd86"
+  },
+  {
+    "path": "mods/ferritecore-9.0.0-fabric.jar",
+    "url": "https://cdn.modrinth.com/data/uXXizFIs/versions/d5ddUdiB/ferritecore-9.0.0-fabric.jar",
+    "size": 72677,
+    "hash": "eac76ff0f3753422c61b2c44487d0d195d88d4bc"
+  },
+  {
+    "path": "mods/lithium-fabric-0.24.7+mc26.1.2.jar",
+    "url": "https://cdn.modrinth.com/data/gvQqBUqZ/versions/Oqq8TOAV/lithium-fabric-0.24.7%2Bmc26.1.2.jar",
+    "size": 912821,
+    "hash": "7959f418969ee8bfe50c0f21f352ed08b382f133"
+  },
+  {
+    "path": "mods/spark-1.10.199-fabric.jar",
+    "url": "https://cdn.modrinth.com/data/l6YH9Als/versions/9no1HuPN/spark-1.10.199-fabric.jar",
+    "size": 4923501,
+    "hash": "2c95e04736646da11e6283335e1272a4e63507c9"
+  },
+  {
+    "path": "mods/comforts-fabric-15.0.0+26.1.2.jar",
+    "url": "https://cdn.modrinth.com/data/SaCpeal4/versions/51cteKda/comforts-fabric-15.0.0%2B26.1.2.jar",
+    "size": 961535,
+    "hash": "f9bd0875fede3cd84b4369d859647c6e299e1f6f"
+  },
+  {
+    "path": "mods/immersive_aircraft-fabric-1.7.0+26.1.2.jar",
+    "url": "https://cdn.modrinth.com/data/x3HZvrj6/versions/9nlykvbr/immersive_aircraft-fabric-1.7.0%2B26.1.2.jar",
+    "size": 2566033,
+    "hash": "719030872a824640a5c3b1da2e4108c2a55dc041"
+  },
+  {
+    "path": "mods/logistics-0.8.13+mc26.1.fabric.jar",
+    "url": "https://cdn.modrinth.com/data/cyW2SS1x/versions/BSQfEHQd/logistics-0.8.13%2Bmc26.1.fabric.jar",
+    "size": 4239238,
+    "hash": "d8adb8b03524a8d51229c23b7b65316f08f0a47b"
+  },
+  {
+    "path": "mods/toms_storage_fabric-26.1-2.10.3.jar",
+    "url": "https://cdn.modrinth.com/data/XZNI4Cpy/versions/9VRUBvKA/toms_storage_fabric-26.1-2.10.3.jar",
+    "size": 1881297,
+    "hash": "abde577abe3443bd6406750cc656f911558a0407"
+  },
+  {
+    "path": "mods/travelersbackpack-fabric-26.1.2-11.2.16.jar",
+    "url": "https://cdn.modrinth.com/data/rlloIFEV/versions/ffEtyna2/travelersbackpack-fabric-26.1.2-11.2.16.jar",
+    "size": 1588787,
+    "hash": "fb5df413b2969e6fea5ed292db1460b17c64ea32"
+  },
+  {
+    "path": "mods/waystones-fabric-26.1.2-26.1.2.19.jar",
+    "url": "https://cdn.modrinth.com/data/LOpKHB2A/versions/oCv3D6bm/waystones-fabric-26.1.2-26.1.2.19.jar",
+    "size": 1253927,
+    "hash": "5517b6347ce8da8bc34599caef9100295f252438"
+  }
+]

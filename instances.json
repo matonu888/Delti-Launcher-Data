@@ -63,5 +63,39 @@
         ],
         "jvm_args": [],
         "game_args": []
+    },
+    {
+        "name": "Delta Craft",
+        "description": "SMP moddeado de Delta: pranks, tecnología, construcción y exploración. Prueba privada.",
+        "version": "1.0.0",
+        "cover": "https://matonu888.github.io/Delti-Launcher-Data/assets/delta-craft/cover.webp",
+        "icon": "https://matonu888.github.io/Delti-Launcher-Data/assets/delta-craft/icon.webp",
+        "url": "https://matonu888.github.io/Delti-Launcher-Data/instances/delta-craft.json",
+        "loader": {
+            "minecraft_version": "26.1.2",
+            "loader_type": "fabric",
+            "loader_version": "0.20.1"
+        },
+        "locked": false,
+        "verify": false,
+        "ignored": [
+            "saves",
+            "logs",
+            "screenshots",
+            "crash-reports",
+            "options.txt",
+            "servers.dat",
+            "config",
+            "resourcepacks",
+            "shaderpacks",
+            "xaero"
+        ],
+        "whitelistActive": true,
+        "whitelist": [
+            "Matonu544"
+        ],
+        "jvm_args": [],
+        "game_args": [],
+        "status": null
     }
 ]
