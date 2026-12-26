@@ -57,10 +57,8 @@
             "shaderpacks",
             "xaero"
         ],
-        "whitelistActive": true,
-        "whitelist": [
-            "Matonu544"
-        ],
+        "whitelistActive": false,
+        "whitelist": [],
         "jvm_args": [],
         "game_args": [],
         "status": null
