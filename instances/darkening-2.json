@@ -14092,5 +14092,11 @@
     "url": "https://cdn.modrinth.com/data/GchcoXML/versions/UynWw2df/oculus-mc1.18.2-1.6.4.jar",
     "size": 3503276,
     "hash": "9bafc5d3069d533c49a19b6f5bdb53637a1d47c2"
+  },
+  {
+    "path": "mods/DarkeningBoss-1.0.0-forge-1.18.2.jar",
+    "url": "https://matonu888.github.io/Delti-Launcher-Data/assets/darkening-2/mods/DarkeningBoss-1.0.0-forge-1.18.2.jar",
+    "size": 6853643,
+    "hash": "ac156ae93775af76b66e937d0defb08aeabd9d4f"
   }
 ]
