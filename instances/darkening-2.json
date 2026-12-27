@@ -14110,5 +14110,11 @@
     "url": "https://cdn.modrinth.com/data/kNxa8z3e/versions/x9u1BLQu/mcw-doors-1.1.5-mc1.18.2forge.jar",
     "size": 1054413,
     "hash": "6d784d7ab171ed2088e83b5ecae2829ec6a2df0e"
+  },
+  {
+    "path": "mods/DarkeningWaypoints-1.0.0-forge-1.18.2.jar",
+    "url": "https://matonu888.github.io/Delti-Launcher-Data/assets/darkening-2/mods/DarkeningWaypoints-1.0.0-forge-1.18.2.jar",
+    "size": 24228,
+    "hash": "4e038870a9a4476152ac2b719eef4c10c2f85899"
   }
 ]
