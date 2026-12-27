@@ -14104,5 +14104,11 @@
     "url": "https://cdn.modrinth.com/data/LNytGWDc/versions/7BIftSin/create-1.18.2-0.5.1.i.jar",
     "size": 15517713,
     "hash": "e40c46604993ff775cd98dd5eb7c95ec1bfe6893"
+  },
+  {
+    "path": "mods/mcw-doors-1.1.5-mc1.18.2forge.jar",
+    "url": "https://cdn.modrinth.com/data/kNxa8z3e/versions/x9u1BLQu/mcw-doors-1.1.5-mc1.18.2forge.jar",
+    "size": 1054413,
+    "hash": "6d784d7ab171ed2088e83b5ecae2829ec6a2df0e"
   }
 ]
