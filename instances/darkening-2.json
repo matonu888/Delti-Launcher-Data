@@ -14116,5 +14116,11 @@
     "url": "https://matonu888.github.io/Delti-Launcher-Data/assets/darkening-2/mods/DarkeningWaypoints-1.0.0-forge-1.18.2.jar",
     "size": 24228,
     "hash": "4e038870a9a4476152ac2b719eef4c10c2f85899"
+  },
+  {
+    "path": "mods/DarkeningShop-1.0.0-forge-1.18.2.jar",
+    "url": "https://matonu888.github.io/Delti-Launcher-Data/assets/darkening-developer/mods/DarkeningShop-1.0.1-forge-1.18.2.jar",
+    "size": 2027839,
+    "hash": "b136bdf9475cd82aaef69285f72bad76e14d4c82"
   }
 ]
