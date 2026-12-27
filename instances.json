@@ -94,5 +94,36 @@
             "ip": "edu-suitability.tun.ply.gg",
             "port": 53817
         }
+    },
+    {
+        "name": "Darkening Z Developer Mode",
+        "description": "",
+        "version": "1.0.0",
+        "cover": "https://matonu888.github.io/Delti-Launcher-Data/assets/darkening-2/cover.webp",
+        "icon": "https://matonu888.github.io/Delti-Launcher-Data/assets/darkening-2/icon.png",
+        "url": "https://matonu888.github.io/Delti-Launcher-Data/instances/darkening-developer.json",
+        "loader": {
+            "minecraft_version": "1.18.2",
+            "loader_type": "forge",
+            "loader_version": "1.18.2-40.2.21"
+        },
+        "locked": false,
+        "verify": false,
+        "ignored": [
+            "saves",
+            "logs",
+            "screenshots",
+            "crash-reports",
+            "options.txt",
+            "servers.dat"
+        ],
+        "whitelistActive": true,
+        "whitelist": [
+            "Matonu544"
+        ],
+        "jvm_args": [],
+        "game_args": [],
+        "status": null,
+        "private": true
     }
 ]
