@@ -1,129 +1,129 @@
 [
-    {
-        "name": "Delta Games 2",
-        "description": "",
-        "version": "1.0.0",
-        "cover": "https://matonu888.github.io/Delti-Launcher-Data/assets/pronto/cover.webp",
-        "icon": "https://matonu888.github.io/Delti-Launcher-Data/assets/pronto/icon-v2.webp",
-        "locked": true,
-        "whitelistActive": false,
-        "whitelist": [],
-        "status": {
-            "nameServer": "Delta Games 2",
-            "ip": "edu-leveraging.tun.ply.gg",
-            "port": 25565
-        },
-        "url": "https://matonu888.github.io/Delti-Launcher-Data/instances/delta-games-2.json",
-        "loader": {
-            "minecraft_version": "1.20.1",
-            "loader_type": "forge",
-            "loader_version": "1.20.1-47.2.20"
-        },
-        "verify": false,
-        "ignored": [
-            "saves",
-            "logs",
-            "screenshots",
-            "crash-reports",
-            "options.txt",
-            "servers.dat"
-        ],
-        "jvm_args": [],
-        "game_args": []
+  {
+    "name": "Delta Games 2",
+    "description": "",
+    "version": "1.0.0",
+    "cover": "https://matonu888.github.io/Delti-Launcher-Data/assets/pronto/cover.webp",
+    "icon": "https://matonu888.github.io/Delti-Launcher-Data/assets/pronto/icon-v2.webp",
+    "locked": true,
+    "whitelistActive": false,
+    "whitelist": [],
+    "status": {
+      "nameServer": "Delta Games 2",
+      "ip": "edu-leveraging.tun.ply.gg",
+      "port": 25565
     },
-    {
-        "name": "Delta Craft",
-        "description": "",
-        "version": "1.0.2",
-        "cover": "https://matonu888.github.io/Delti-Launcher-Data/assets/delta-craft/cover-v2.webp",
-        "icon": "https://matonu888.github.io/Delti-Launcher-Data/assets/delta-craft/icon.webp",
-        "url": "https://matonu888.github.io/Delti-Launcher-Data/instances/delta-craft.json",
-        "loader": {
-            "minecraft_version": "26.1.2",
-            "loader_type": "fabric",
-            "loader_version": "0.20.1"
-        },
-        "locked": false,
-        "verify": false,
-        "ignored": [
-            "saves",
-            "logs",
-            "screenshots",
-            "crash-reports",
-            "options.txt",
-            "servers.dat",
-            "config",
-            "resourcepacks",
-            "shaderpacks",
-            "xaero"
-        ],
-        "whitelistActive": false,
-        "whitelist": [],
-        "jvm_args": [],
-        "game_args": [],
-        "status": null
+    "url": "https://matonu888.github.io/Delti-Launcher-Data/instances/delta-games-2.json",
+    "loader": {
+      "minecraft_version": "1.20.1",
+      "loader_type": "forge",
+      "loader_version": "1.20.1-47.2.20"
     },
-    {
-        "name": "Darkening Z - Rise of the Death",
-        "description": "",
-        "version": "1.0.7",
-        "cover": "https://matonu888.github.io/Delti-Launcher-Data/assets/darkening-2/cover.webp",
-        "icon": "https://matonu888.github.io/Delti-Launcher-Data/assets/darkening-2/icon.png",
-        "url": "https://matonu888.github.io/Delti-Launcher-Data/instances/darkening-2.json",
-        "loader": {
-            "minecraft_version": "1.18.2",
-            "loader_type": "forge",
-            "loader_version": "1.18.2-40.2.21"
-        },
-        "locked": false,
-        "verify": false,
-        "ignored": [
-            "saves",
-            "logs",
-            "screenshots",
-            "crash-reports",
-            "options.txt",
-            "servers.dat"
-        ],
-        "whitelistActive": false,
-        "whitelist": [],
-        "jvm_args": [],
-        "game_args": [],
-        "status": {
-            "nameServer": "Darkening Z",
-            "ip": "edu-suitability.tun.ply.gg",
-            "port": 53817
-        }
+    "verify": false,
+    "ignored": [
+      "saves",
+      "logs",
+      "screenshots",
+      "crash-reports",
+      "options.txt",
+      "servers.dat"
+    ],
+    "jvm_args": [],
+    "game_args": []
+  },
+  {
+    "name": "Delta Craft",
+    "description": "",
+    "version": "1.0.2",
+    "cover": "https://matonu888.github.io/Delti-Launcher-Data/assets/delta-craft/cover-v2.webp",
+    "icon": "https://matonu888.github.io/Delti-Launcher-Data/assets/delta-craft/icon.webp",
+    "url": "https://matonu888.github.io/Delti-Launcher-Data/instances/delta-craft.json",
+    "loader": {
+      "minecraft_version": "26.1.2",
+      "loader_type": "fabric",
+      "loader_version": "0.20.1"
     },
-    {
-        "name": "Darkening Z Developer Mode",
-        "description": "",
-        "version": "1.0.1",
-        "cover": "https://matonu888.github.io/Delti-Launcher-Data/assets/darkening-2/cover.webp",
-        "icon": "https://matonu888.github.io/Delti-Launcher-Data/assets/darkening-2/icon.png",
-        "url": "https://matonu888.github.io/Delti-Launcher-Data/instances/darkening-developer.json",
-        "loader": {
-            "minecraft_version": "1.18.2",
-            "loader_type": "forge",
-            "loader_version": "1.18.2-40.2.21"
-        },
-        "locked": false,
-        "verify": false,
-        "ignored": [
-            "saves",
-            "logs",
-            "screenshots",
-            "crash-reports",
-            "options.txt",
-            "servers.dat"
-        ],
-        "whitelistActive": true,
-        "whitelist": [
-            "Matonu544"
-        ],
-        "jvm_args": [],
-        "game_args": [],
-        "status": null,
-        "private": true
+    "locked": false,
+    "verify": false,
+    "ignored": [
+      "saves",
+      "logs",
+      "screenshots",
+      "crash-reports",
+      "options.txt",
+      "servers.dat",
+      "config",
+      "resourcepacks",
+      "shaderpacks",
+      "xaero"
+    ],
+    "whitelistActive": false,
+    "whitelist": [],
+    "jvm_args": [],
+    "game_args": [],
+    "status": null
+  },
+  {
+    "name": "Darkening Z - Rise of the Death",
+    "description": "",
+    "version": "1.0.8",
+    "cover": "https://matonu888.github.io/Delti-Launcher-Data/assets/darkening-2/cover.webp",
+    "icon": "https://matonu888.github.io/Delti-Launcher-Data/assets/darkening-2/icon.png",
+    "url": "https://matonu888.github.io/Delti-Launcher-Data/instances/darkening-2.json",
+    "loader": {
+      "minecraft_version": "1.18.2",
+      "loader_type": "forge",
+      "loader_version": "1.18.2-40.2.21"
+    },
+    "locked": false,
+    "verify": false,
+    "ignored": [
+      "saves",
+      "logs",
+      "screenshots",
+      "crash-reports",
+      "options.txt",
+      "servers.dat"
+    ],
+    "whitelistActive": false,
+    "whitelist": [],
+    "jvm_args": [],
+    "game_args": [],
+    "status": {
+      "nameServer": "Darkening Z",
+      "ip": "edu-suitability.tun.ply.gg",
+      "port": 53817
     }
+  },
+  {
+    "name": "Darkening Z Developer Mode",
+    "description": "",
+    "version": "1.0.2",
+    "cover": "https://matonu888.github.io/Delti-Launcher-Data/assets/darkening-2/cover.webp",
+    "icon": "https://matonu888.github.io/Delti-Launcher-Data/assets/darkening-2/icon.png",
+    "url": "https://matonu888.github.io/Delti-Launcher-Data/instances/darkening-developer.json",
+    "loader": {
+      "minecraft_version": "1.18.2",
+      "loader_type": "forge",
+      "loader_version": "1.18.2-40.2.21"
+    },
+    "locked": false,
+    "verify": false,
+    "ignored": [
+      "saves",
+      "logs",
+      "screenshots",
+      "crash-reports",
+      "options.txt",
+      "servers.dat"
+    ],
+    "whitelistActive": true,
+    "whitelist": [
+      "Matonu544"
+    ],
+    "jvm_args": [],
+    "game_args": [],
+    "status": null,
+    "private": true
+  }
 ]
