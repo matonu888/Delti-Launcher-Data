@@ -13930,5 +13930,11 @@
     "url": "https://matonu888.github.io/Delti-Launcher-Data/assets/darkening-developer/mods/DarkeningShop-2.0.1-forge-1.18.2.jar",
     "size": 4465163,
     "hash": "b3edd65c0849e7181f04dc8c371cd7a2e8423896"
+  },
+  {
+    "path": "mods/CustomPlayerModels-1.18-0.6.28a.jar",
+    "url": "https://cdn.modrinth.com/data/h1E7sQNL/versions/nQty5YoZ/CustomPlayerModels-1.18-0.6.28a.jar",
+    "size": 2807276,
+    "hash": "6cc8f9267400969ad51fee1f96a5f2324572931c"
   }
 ]
