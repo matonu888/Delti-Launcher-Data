@@ -32,38 +32,6 @@
     "game_args": []
   },
   {
-    "name": "Delta Craft",
-    "description": "",
-    "version": "1.0.2",
-    "cover": "https://matonu888.github.io/Delti-Launcher-Data/assets/delta-craft/cover-v2.webp",
-    "icon": "https://matonu888.github.io/Delti-Launcher-Data/assets/delta-craft/icon.webp",
-    "url": "https://matonu888.github.io/Delti-Launcher-Data/instances/delta-craft.json",
-    "loader": {
-      "minecraft_version": "26.1.2",
-      "loader_type": "fabric",
-      "loader_version": "0.20.1"
-    },
-    "locked": false,
-    "verify": false,
-    "ignored": [
-      "saves",
-      "logs",
-      "screenshots",
-      "crash-reports",
-      "options.txt",
-      "servers.dat",
-      "config",
-      "resourcepacks",
-      "shaderpacks",
-      "xaero"
-    ],
-    "whitelistActive": false,
-    "whitelist": [],
-    "jvm_args": [],
-    "game_args": [],
-    "status": null
-  },
-  {
     "name": "Darkening Z - Rise of the Death",
     "description": "",
     "version": "1.0.15",
@@ -96,34 +64,37 @@
     }
   },
   {
-    "name": "Darkening Z Developer Mode",
+    "name": "PRONTO · Backrooms",
     "description": "",
-    "version": "1.0.7",
-    "cover": "https://matonu888.github.io/Delti-Launcher-Data/assets/darkening-2/cover.webp",
-    "icon": "https://matonu888.github.io/Delti-Launcher-Data/assets/darkening-2/icon.png",
-    "url": "https://matonu888.github.io/Delti-Launcher-Data/instances/darkening-developer.json",
-    "loader": {
-      "minecraft_version": "1.18.2",
-      "loader_type": "forge",
-      "loader_version": "1.18.2-40.2.21"
-    },
-    "locked": false,
+    "version": "0.0.0",
+    "cover": "https://matonu888.github.io/Delti-Launcher-Data/assets/upcoming/backrooms.webp",
+    "icon": "https://matonu888.github.io/Delti-Launcher-Data/assets/upcoming/locked-icon.webp",
+    "url": null,
+    "loader": null,
+    "locked": true,
     "verify": false,
-    "ignored": [
-      "saves",
-      "logs",
-      "screenshots",
-      "crash-reports",
-      "options.txt",
-      "servers.dat"
-    ],
-    "whitelistActive": true,
-    "whitelist": [
-      "Matonu544"
-    ],
+    "ignored": [],
+    "whitelistActive": false,
+    "whitelist": [],
     "jvm_args": [],
     "game_args": [],
-    "status": null,
-    "private": true
+    "status": null
+  },
+  {
+    "name": "PRONTO · Dedsafio 4",
+    "description": "",
+    "version": "0.0.0",
+    "cover": "https://matonu888.github.io/Delti-Launcher-Data/assets/upcoming/dedsafio-4.webp",
+    "icon": "https://matonu888.github.io/Delti-Launcher-Data/assets/upcoming/locked-icon.webp",
+    "url": null,
+    "loader": null,
+    "locked": true,
+    "verify": false,
+    "ignored": [],
+    "whitelistActive": false,
+    "whitelist": [],
+    "jvm_args": [],
+    "game_args": [],
+    "status": null
   }
 ]
